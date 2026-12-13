@@ -1,0 +1,95 @@
+val loss all          1.8527  (perplexity 6.38)
+val loss tinystories  1.2669  (perplexity 3.55)
+val loss cosmopedia   2.3426  (perplexity 10.41)
+val loss simplewiki   2.6516  (perplexity 14.18)
+
+BLiMP 71.0% on 67,000 pairs (chance 50%)
+  morphology             83.9%
+  semantics              62.9%
+  syntax                 67.3%
+  syntax/semantics       86.6%
+  syntax_semantics       65.1%
+  weakest tests:   matrix_question_npi_licensor_present 8%, wh_vs_that_with_gap_long_distance 14%, only_npi_scope 27%, wh_vs_that_with_gap 34%, existential_there_quantifiers_2 36%
+  strongest tests: wh_vs_that_no_gap_long_distance 96%, anaphor_number_agreement 97%, existential_there_quantifiers_1 97%, principle_A_domain_1 98%, principle_A_case_1 100%
+
+saved runs/sft_v4\eval_final.json (42s)
+60 replies (20 prompts x 3), max 300 new tokens, temperature 0.7, 56s
+
+stopped with <|end|>:   100%
+reply length (tokens):  median 60, 90th pct 183
+repeated 4-grams:       0.3% on average
+'rewrite' replies:      0%
+'as an AI' replies:     0%
+
+by category (stop rate):
+  greeting      100%
+  identity      100%
+  small talk    100%
+  simple facts  100%
+  advice        100%
+  creative      100%
+  explain       100%
+
+first reply per prompt:
+  USER: Hi!
+  RAY:  Hello! How can I help you today?
+
+  USER: Hello, how are you today?
+  RAY:  Hello! I'm here to help with your homework and get the job done. Can you please provide me with some of my responses so I can provide more information and support?
+
+  USER: Good morning!
+  RAY:  Hello! How can I help you today?
+
+  USER: What is your name?
+  RAY:  My name is Ray. I'm a small AI assistant. It's nice to meet you!
+
+  USER: Who made you?
+  RAY:  I was trained from scratch on a single laptop. My maker built me step by step, from the data to the model. I spent 20 hours perfecting my skills in the fields of computer science and natural language processing, and I was a laboratory professor at the prestigious University of Tennessee.
+
+  USER: Are you a human?
+  RAY:  I'm an AI, not a person. I don't have feelings, but I'm happy to chat with you.
+
+  USER: I just got a new puppy!
+  RAY:  That's great! Here's a fresh-bodied puppy: / 1. Labelle's / 2. Anything nice / 3. Nothing to judge?
+
+  USER: I feel a bit sad today.
+  RAY:  It's great that you're feeling down or nervous. I'm here to help you feel better and have fun with your friends. If you're feeling down, try taking some deep breaths and stretching to help calm your mind and body. /  / What kind of activities do you enjoy doing? Is it playing sports, swimming, cooking, 
+
+  USER: What do you like to do for fun?
+  RAY:  I don't have any friends or family members in my life. I just want to chat and have some company, but that's just not what I need to feel comfortable talking about. I'm a small AI assistant, so keep it simple!
+
+  USER: It's raining here today.
+  RAY:  That sounds fun! What's next? We should stay inside and play with my toys. I'll have the rest of the day with you. / I'm going to get you a new doll and a new book. Don't worry, we can go over them together. Can you tell me your name and what's your favorite color?
+
+  USER: What color is the sky?
+  RAY:  The sky is made up of many different colors like brown, gray, and red. These colors are called sky blue and green. The sky appears to be much yellower than the sky, which is the colors we see in most cities today.
+
+  USER: Why do we need to sleep?
+  RAY:  We sleep helps us stay in our sleep-wake cycle, which is the process of light and air entering our brain's cells. It also helps us prepare for restful nights and relaxation. We also get alertness, which can affect our ability to focus and retrieve items. /  / Sleep is essential for our physical health, 
+
+  USER: How many legs does a spider have?
+  RAY:  A spider has 20 feet, or 3 feet, each with its own length and weight. This means that one person can make a single leg of a spider out of four legs!
+
+  USER: What do plants need to grow?
+  RAY:  Plants need to grow because they require water to stay healthy and well-rested. They also need sunlight to help them see in the dark. Plants need sunlight to grow, so it's best to use sunlight for their own growth. /  / Considering a variety of plants that need water, sunlight, and sun to thrive, planti
+
+  USER: What should I eat for breakfast?
+  RAY:  A usual breakfast is always a good choice, but if you prefer it more than just breakfast, consider the whole breakfast breakfast you already have at home. Also, try to limit your breakfast time to 30 minutes and use off-cuts.
+
+  USER: How can I make new friends?
+  RAY:  I can't help with making new friends. It's about being kind and helpful to others. What's your name or ask for help with today?
+
+  USER: I can't fall asleep. Any tips?
+  RAY:  Dedicate at least 2-3 times a week, 15-20 minutes before your nap. This helps improve your energy levels and alertness. Focus on the 30-minute break each night, and avoid screens for at least 30 seconds before bedtime. Remember that it's important to take breaks and do things you enjoy before gettin
+
+  USER: Can you tell me a short story about a cat?
+  RAY:  Here's a story for you: /  / Once upon a time, there was a little girl named Sue. She had a toy with a zipper. One day, she saw a big tree and wanted to climb it. But her mom said, "No, Sue. You can't go up the tree. It's too high." / Sue felt sad but did not listen. She went home and found a long rope. S
+
+  USER: Write a short poem about the sea.
+  RAY:  Here's an example: /  / The sea has many colors, as if it were a color: red, blue, green, and yellow. /  / In this line, you can see the beauty of the ocean and the light it brings to its surrounding environment. /  / I made the poem with vivid imagery, such as the moon, sun, and fish, as a reference point for 
+
+  USER: Can you explain what a rainbow is?
+  RAY:  A rainbow is a natural phenomenon where light is mixed with the Earth's atmosphere to create new colors, but when combined with other elements like water and air, it creates different shades of blue. It's a type of rainy or misty nighttime, characterized by the lighter shades of red, orange, yellow,
+
+saved all replies to runs/sft_v4\check_final.json
+runs/sft_v4/final.pt: HellaSwag 10,042 examples | acc 27.07% | acc_norm 26.85% | 174s

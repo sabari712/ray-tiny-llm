@@ -1,0 +1,42 @@
+{
+  "args": {
+    "init": "runs/medium/final.pt",
+    "name": "sft",
+    "resume": false,
+    "overwrite": false,
+    "device": "cuda",
+    "epochs": 3.0,
+    "max_steps": null,
+    "lr": 0.0001,
+    "min_lr_ratio": 0.1,
+    "warmup": 50,
+    "weight_decay": 0.0,
+    "micro_batch": 16,
+    "grad_accum": 4,
+    "grad_clip": 1.0,
+    "eval_every": 100,
+    "ckpt_every": 200,
+    "pretrain_eval_batches": 20,
+    "val_rows": null,
+    "seed": 1337
+  },
+  "init": "runs/medium/final.pt",
+  "model": {
+    "vocab_size": 8192,
+    "block_size": 512,
+    "n_layer": 12,
+    "n_head": 8,
+    "n_embd": 512,
+    "ffn_hidden": 1408,
+    "rope_theta": 10000.0,
+    "norm_eps": 1e-05
+  },
+  "max_steps": 1335,
+  "steps_per_epoch": 445,
+  "data": {
+    "train_rows": 28541,
+    "train_tokens": 14641533,
+    "train_trained_tokens": 9304248,
+    "name": "Ray"
+  }
+}

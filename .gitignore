@@ -1,0 +1,15 @@
+# Generated data (recreate with the scripts in data/)
+raw/
+tokenized/
+eval_data/
+
+# Model weights: download them from the GitHub Releases page
+*.pt
+*.gguf
+exports/hf/
+runs/**/STOP
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/

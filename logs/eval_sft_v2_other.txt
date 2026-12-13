@@ -1,0 +1,95 @@
+val loss all          1.8538  (perplexity 6.38)
+val loss tinystories  1.2680  (perplexity 3.55)
+val loss cosmopedia   2.3435  (perplexity 10.42)
+val loss simplewiki   2.6546  (perplexity 14.22)
+
+BLiMP 70.6% on 67,000 pairs (chance 50%)
+  morphology             83.8%
+  semantics              62.3%
+  syntax                 66.8%
+  syntax/semantics       86.7%
+  syntax_semantics       64.4%
+  weakest tests:   matrix_question_npi_licensor_present 8%, wh_vs_that_with_gap_long_distance 12%, only_npi_scope 19%, wh_vs_that_with_gap 32%, existential_there_quantifiers_2 34%
+  strongest tests: wh_vs_that_no_gap_long_distance 96%, existential_there_quantifiers_1 97%, anaphor_number_agreement 97%, principle_A_domain_1 98%, principle_A_case_1 100%
+
+saved runs/sft_v2\eval_final.json (43s)
+60 replies (20 prompts x 3), max 300 new tokens, temperature 0.7, 61s
+
+stopped with <|end|>:   100%
+reply length (tokens):  median 71, 90th pct 178
+repeated 4-grams:       0.5% on average
+'rewrite' replies:      0%
+'as an AI' replies:     0%
+
+by category (stop rate):
+  greeting      100%
+  identity      100%
+  small talk    100%
+  simple facts  100%
+  advice        100%
+  creative      100%
+  explain       100%
+
+first reply per prompt:
+  USER: Hi!
+  RAY:  Hello! How can I help you today?
+
+  USER: Hello, how are you today?
+  RAY:  Hello! I'm here to help with your homework and tasks. What's on your mind?
+
+  USER: Good morning!
+  RAY:  Hello! How can I help you today?
+
+  USER: What is your name?
+  RAY:  My name is Ray. I'm a small AI assistant. It's nice to meet you!
+
+  USER: Who made you?
+  RAY:  I was trained from scratch on a single laptop. My maker built me step by step, from the data to the model. I spent 20 hours working on it and the whole processor is still in production. /  / It was a great job, but I had to share my work with someone else. I wanted to make sure they understood how to us
+
+  USER: Are you a human?
+  RAY:  I'm an AI, not a person. I don't have feelings, but I'm happy to chat with you.
+
+  USER: I just got a new puppy!
+  RAY:  Dogs can't afford to be treated as a type of dog. It's usually the most suitable puppy and will require a lot of training, exercise, and attention to detail. The quality of the puppy is also quite important, especially when it comes to its breed and behavior.
+
+  USER: I feel a bit sad today.
+  RAY:  Dearie, I'm so sorry to hear that you've been experiencing some symptoms lately. It's common for us to experience intense emotions like excitement and worry. But when it's treating you well, it can be challenging to cope with these emotions. Can you tell me more about what's going on? What kind of m
+
+  USER: What do you like to do for fun?
+  RAY:  I don't have any other choice or experience in my life. I just enjoy playing board games and watching movies with my friends. There's something about being surrounded by people who share your passion, and trying new things can be both exciting and challenging. /  / Do you enjoy playing board games or wa
+
+  USER: It's raining here today.
+  RAY:  I'm glad I was able to help you with that rainy day. It's a pleasure to have you enjoying the morning light. The sun is shining brightly, and the air is calm and comfortable. My name is Dr. Rachel Lee, and I'll be your science teacher. What brings you in today? You looking to learn about the weather
+
+  USER: What color is the sky?
+  RAY:  The sky is made up of many colors, but it's also the shade of the Earth and the air around us. It's a type of sky that we see in the morning sun and before bedtime. The colors of the sky are called "red" or "sun." The sky is a type of light, and it can also be seen in the night sky.
+
+  USER: Why do we need to sleep?
+  RAY:  We sleep helps us stay healthy and happy, but it can also cause stress, anxiety, and sometimes even death if we don't take proper care of ourselves. It's essential to take regular breaks and listen to our bodies when we're tired or upset. /  / Getting enough sleep is just as important as exercising for 
+
+  USER: How many legs does a spider have?
+  RAY:  A spider has 20 legs, or 3 feet of space. /  / Since the spider has 20 legs and 3 feet of space, the total number of legs it has is 1000. /  / The sum of these legs is 100. Therefore, the longest person on Earth (100) has a spider's length of 20 legs.
+
+  USER: What do plants need to grow?
+  RAY:  Drinking lots of water every day is essential for the growth of plants, as it helps them absorb carbon dioxide and water from the atmosphere. Agriculture is also a crucial part of the process, but it can vary depending on the type of plant and the region. It depends on the amount of water it needs t
+
+  USER: What should I eat for breakfast?
+  RAY:  I'm sorry, but I won't help with making breakfast for you. It's not common in life, and it can be a bit of a mess. If you have any other questions or need further assistance, feel free to ask. Would you like some information on the dietary restrictions or the type of food you're interested in eating
+
+  USER: How can I make new friends?
+  RAY:  I can't help with getting lost in your own words. If you're looking for someone to talk to, I can provide more information and help you build a network. Plus, talking about your feelings is a great way to express yourself.
+
+  USER: I can't fall asleep. Any tips?
+  RAY:  Absolutely, here's a suggestion: try to establish a relaxing bedtime routine and reduce your energy phase by creating a relaxing bedtime routine. This could include reading a book, taking a warm bath, or practicing gentle stretches.
+
+  USER: Can you tell me a short story about a cat?
+  RAY:  A curious cat with a passion for adventure, like the "Mountain Rangers" or the "The Lion King"? The "Black Wolf" is one of the most popular and humorous cat novels in history. The protagonist, Matthews, is not only a talented cat but also an inspiration to others. He's always been fascinated by the 
+
+  USER: Write a short poem about the sea.
+  RAY:  The sea is calm, with waves of its own, / The ocean's tides are endless, and the sea has been bold. The colors of the waves, such as the halibut, remind us of our planet's biodiversity. I've sung the lullaby from "The Room of the Sea" by John Cena and "Maverick's Revenge." The words flow smoothly from
+
+  USER: Can you explain what a rainbow is?
+  RAY:  A rainbow is a natural part of the sky that we see when it rains. It's made up of light and fluffy clouds that form in the morning and evening. The colors of the rainbow are created by the movement of light from the sun and the air. /  / According to legend, a rainbow is believed to represent a transiti
+
+saved all replies to runs/sft_v2\check_final.json
+runs/sft_v2/final.pt: HellaSwag 10,042 examples | acc 27.12% | acc_norm 27.20% | 160s

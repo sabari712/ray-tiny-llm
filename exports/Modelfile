@@ -1,0 +1,22 @@
+# Ray v4: a 43M-parameter chat model trained from scratch on a laptop (see README.md).
+FROM ./ray-v4-f16.gguf
+
+# Ray's chat format: <|endoftext|><|system|>S<|end|><|user|>U<|end|><|assistant|>A<|end|>...
+# (<|endoftext|> is added automatically as the BOS token)
+TEMPLATE """{{- range .Messages }}
+{{- if eq .Role "system" }}<|system|>{{ .Content }}<|end|>
+{{- else if eq .Role "user" }}<|user|>{{ .Content }}<|end|>
+{{- else if eq .Role "assistant" }}<|assistant|>{{ .Content }}<|end|>
+{{- end }}
+{{- end }}<|assistant|>"""
+SYSTEM """You are a friendly assistant."""
+
+# Same sampling as chat.py and the Phase 5 test
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER num_ctx 512
+PARAMETER num_predict 200
+PARAMETER stop "<|end|>"
+PARAMETER stop "<|endoftext|>"
+PARAMETER stop "<|user|>"

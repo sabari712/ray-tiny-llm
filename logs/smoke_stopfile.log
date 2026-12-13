@@ -1,0 +1,20 @@
+model small: 17.3M params | 152 steps x 131,072 tokens = 20M tokens | micro-batch 32 x 512, grad accum 8 | data: 12 shards (pretrain_train_000001.npy ...)
+  eval @ step 0: val loss 9.0633 (tinystories 9.064  cosmopedia 9.058  simplewiki 9.039) | BLiMP 44.9% (670 pairs) | 1.9s
+step     0/152 | loss 9.0625 | lr 4.00e-05 | norm 5.245 | 1693 ms | 77.4k tok/s | ETA 0h04m | GPU 69C 2565MHz 85W
+step     1/152 | loss 8.8514 | lr 8.00e-05 | norm 4.724 | 1594 ms | 82.3k tok/s | ETA 0h04m
+step     2/152 | loss 8.5972 | lr 1.20e-04 | norm 3.134 | 1593 ms | 82.3k tok/s | ETA 0h04m
+step     3/152 | loss 8.4519 | lr 1.60e-04 | norm 2.069 | 1590 ms | 82.5k tok/s | ETA 0h03m
+step     4/152 | loss 8.3243 | lr 2.00e-04 | norm 1.854 | 1596 ms | 82.1k tok/s | ETA 0h03m
+step     5/152 | loss 8.2767 | lr 2.40e-04 | norm 1.704 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step     6/152 | loss 8.1985 | lr 2.80e-04 | norm 1.673 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step     7/152 | loss 8.1078 | lr 3.20e-04 | norm 1.612 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step     8/152 | loss 7.9442 | lr 3.60e-04 | norm 1.657 | 1594 ms | 82.2k tok/s | ETA 0h03m
+step     9/152 | loss 7.8183 | lr 4.00e-04 | norm 1.671 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    10/152 | loss 7.8066 | lr 4.40e-04 | norm 8.461 | 1591 ms | 82.4k tok/s | ETA 0h03m | GPU 73C 2565MHz 86W
+step    11/152 | loss 7.5514 | lr 4.80e-04 | norm 1.459 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    12/152 | loss 7.4316 | lr 5.20e-04 | norm 1.773 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    13/152 | loss 7.3421 | lr 5.60e-04 | norm 1.702 | 1594 ms | 82.3k tok/s | ETA 0h03m
+step    14/152 | loss 7.2269 | lr 6.00e-04 | norm 1.583 | 1590 ms | 82.4k tok/s | ETA 0h03m
+step    15/152 | loss 7.0660 | lr 6.40e-04 | norm 1.219 | 1594 ms | 82.2k tok/s | ETA 0h03m
+step    16/152 | loss 6.9939 | lr 6.80e-04 | norm 1.015 | 1593 ms | 82.3k tok/s | ETA 0h03m
+stopping after step 16 as requested; checkpoint saved. Continue with --resume

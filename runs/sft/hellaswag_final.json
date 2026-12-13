@@ -1,0 +1,6 @@
+{
+  "weights": "runs/sft/final.pt",
+  "examples": 10042,
+  "acc": 0.26757618004381595,
+  "acc_norm": 0.2682732523401713
+}

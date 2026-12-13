@@ -1,0 +1,95 @@
+val loss all          1.8523  (perplexity 6.37)
+val loss tinystories  1.2670  (perplexity 3.55)
+val loss cosmopedia   2.3426  (perplexity 10.41)
+val loss simplewiki   2.6475  (perplexity 14.12)
+
+BLiMP 71.0% on 67,000 pairs (chance 50%)
+  morphology             84.1%
+  semantics              64.1%
+  syntax                 67.0%
+  syntax/semantics       86.1%
+  syntax_semantics       64.4%
+  weakest tests:   matrix_question_npi_licensor_present 8%, wh_vs_that_with_gap_long_distance 13%, only_npi_scope 23%, wh_vs_that_with_gap 34%, left_branch_island_echo_question 40%
+  strongest tests: wh_vs_that_no_gap_long_distance 96%, anaphor_number_agreement 97%, principle_A_domain_1 98%, existential_there_quantifiers_1 98%, principle_A_case_1 100%
+
+saved runs/sft_v3\eval_final.json (43s)
+60 replies (20 prompts x 3), max 300 new tokens, temperature 0.7, 64s
+
+stopped with <|end|>:   100%
+reply length (tokens):  median 82, 90th pct 183
+repeated 4-grams:       0.8% on average
+'rewrite' replies:      0%
+'as an AI' replies:     0%
+
+by category (stop rate):
+  greeting      100%
+  identity      100%
+  small talk    100%
+  simple facts  100%
+  advice        100%
+  creative      100%
+  explain       100%
+
+first reply per prompt:
+  USER: Hi!
+  RAY:  Hello! How can I help you today?
+
+  USER: Hello, how are you today?
+  RAY:  Hello! How can I help you today?
+
+  USER: Good morning!
+  RAY:  Hello! How can I help you today?
+
+  USER: What is your name?
+  RAY:  My name is Ray. I'm a small AI assistant. It's nice to meet you!
+
+  USER: Who made you?
+  RAY:  I was trained from scratch on a single laptop. My maker built me step by step, from the data to the model. I spent 20 hours poring over and over, trying to make sense of my data and get an idea of what I might have done. /  / The first thing that happened to me is the use of a "number" - this is the num
+
+  USER: Are you a human?
+  RAY:  I'm an AI, not a person. I don't have feelings, but I'm happy to chat with you.
+
+  USER: I just got a new puppy!
+  RAY:  That's great! How did you do it? You got one!
+
+  USER: I feel a bit sad today.
+  RAY:  It's great that you're feeling down or nervous. I'm sure you're experiencing some symptoms like feeling extremely tired, withdrawal symptoms like fatigue, diarrhea, or fatigue. But I know it can be hard to shake off the feeling of tiredness. I want to start fresh and get back to my normal routine. /  / 
+
+  USER: What do you like to do for fun?
+  RAY:  I don't have any other choice. I like to play games and create my own stories, and I enjoy solving puzzles and riddles. My favorite hobby is collecting vintage sports memorabilia. I collect old sports memorabilia, like the Mona Lisa or the Hamilton 1975 documentary film "Star Wars." What's your pass
+
+  USER: It's raining here today.
+  RAY:  I'm sorry, but this is a tricky situation. If you want to make sure the weather is not bad, we can try to find a solution. Can you tell me what kind of weather you like? What type of weather is your climate? A hot climate? A hot climate? A hot climate? A cold one? A dry climate? Avoidance weather or
+
+  USER: What color is the sky?
+  RAY:  The sky is made up of many different colors like brown, gray, and red. These colors are called sky blue. Each morning, the sky appears to change color with its own unique pattern. The colors are called sky blue, and they can be seen as the second color in the sky. /  / The moon has 400 ml (200.77 liters
+
+  USER: Why do we need to sleep?
+  RAY:  We need to sleep because of the Earth's gravity. The Earth has a gravitational pull and it is about 20 times more powerful than the Earth's gravitational pull, which is about 15 times more powerful than the Earth's gravitational pull. This force causes the Earth to rotate in opposite directions, cre
+
+  USER: How many legs does a spider have?
+  RAY:  A spider has 20 legs, so it has 14 legs. /  / If the spiders are fictional creatures with their own bodies, then they have 20 legs and 14 legs. /  / Therefore, a spider has 20 legs. The species of spider is known as an "Other". It is the only species in the universe to have one leg, with no other species. H
+
+  USER: What do plants need to grow?
+  RAY:  Plants need water, sunlight, and nutrients from the soil to grow their bodies, but they don't require enough water to survive. They need more nitrogen, oxygen, and other nutrients to stay healthy and strong. /  / Salt is used in various ways to help them grow. It helps to absorb hydrolysis (energy that 
+
+  USER: What should I eat for breakfast?
+  RAY:  A usual breakfast is always a good choice, but it's still the most common one you can have when you're done with your allowance. Try to limit it to one type of breakfast, and avoid whole foods like toast, oatmeal, or yogurt.
+
+  USER: How can I make new friends?
+  RAY:  I can't help with that. Being open to learning is also important for building friendships and forming strong bonds. If you're looking to build a friendship or something, I can offer some general advice on how to approach meeting people from diverse backgrounds and perspectives. /  / If you're unsure abo
+
+  USER: I can't fall asleep. Any tips?
+  RAY:  One simple tip is to try some calming activities, such as reading a book, taking a warm bath, or practicing gentle stretches before bed. This helps reduce the risk of sleep-related health issues. /  / Another tip is to use calming activities like brushing your teeth, waking up twice a night, and soothin
+
+  USER: Can you tell me a short story about a cat?
+  RAY:  Once upon a time, there was a little cat named Kitty. Kitty loved to play with her ball and run around in the sun. One day, she saw something new in the house. It was a big, round thing that looked like a carrot. / Kitty wanted to show her friend, Bunny. So, she rolled over to Bunny's room. "Bunny, co
+
+  USER: Write a short poem about the sea.
+  RAY:  Here's an example: /  / The sea has many colors, as if it were a rainbow. / It shines in the sun, so its colors shine brightly. / It shiness and glows like a star. / It shines bright, as if the sun shines on it. / The sea is peaceful, as it shines. / The sea has a beautiful sight, so its colors shine even brighte
+
+  USER: Can you explain what a rainbow is?
+  RAY:  A rainbow is a natural phenomenon where light is scattered more easily than other colors, often in different shades of blue and green. It is the scientific concept that scientists have discovered through research in the sun and air pressure sensors, which can convert light energy into electricity. /  / 
+
+saved all replies to runs/sft_v3\check_final.json
+runs/sft_v3/final.pt: HellaSwag 10,042 examples | acc 26.99% | acc_norm 27.11% | 182s

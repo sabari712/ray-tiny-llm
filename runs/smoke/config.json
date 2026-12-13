@@ -1,0 +1,33 @@
+{
+  "model": {
+    "vocab_size": 8192,
+    "block_size": 512,
+    "n_layer": 8,
+    "n_head": 6,
+    "n_embd": 384,
+    "ffn_hidden": 1024,
+    "rope_theta": 10000.0,
+    "norm_eps": 1e-05
+  },
+  "train": {
+    "model": "small",
+    "micro_batch": 32,
+    "total_batch_tokens": 131072,
+    "max_tokens": 20000000,
+    "max_lr": 0.0008,
+    "min_lr_ratio": 0.1,
+    "warmup_steps": 20,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "eval_every": 25,
+    "eval_batches": 10,
+    "source_eval_batches": 5,
+    "blimp_per_test": 10,
+    "sample_every": 50,
+    "ckpt_every": 50,
+    "keep_every": 0,
+    "seed": 1337
+  },
+  "max_steps": 152,
+  "grad_accum": 8
+}

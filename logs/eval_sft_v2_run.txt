@@ -1,0 +1,2 @@
+generated 50 x 3 replies in 145s
+wrote logs\eval_sft_v2.md

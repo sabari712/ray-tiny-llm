@@ -1,0 +1,182 @@
+model small: 17.3M params | 152 steps x 131,072 tokens = 20M tokens | micro-batch 32 x 512, grad accum 8 | data: 12 shards (pretrain_train_000001.npy ...)
+  eval @ step 0: val loss 9.0633 (tinystories 9.064  cosmopedia 9.058  simplewiki 9.039) | BLiMP 44.9% (670 pairs) | 2.0s
+step     0/152 | loss 9.0625 | lr 4.00e-05 | norm 5.245 | 1675 ms | 78.3k tok/s | ETA 0h04m | GPU 54C 2580MHz 82W
+step     1/152 | loss 8.8514 | lr 8.00e-05 | norm 4.724 | 1590 ms | 82.4k tok/s | ETA 0h04m
+step     2/152 | loss 8.5972 | lr 1.20e-04 | norm 3.134 | 1589 ms | 82.5k tok/s | ETA 0h04m
+step     3/152 | loss 8.4519 | lr 1.60e-04 | norm 2.069 | 1589 ms | 82.5k tok/s | ETA 0h03m
+step     4/152 | loss 8.3243 | lr 2.00e-04 | norm 1.854 | 1592 ms | 82.4k tok/s | ETA 0h03m
+step     5/152 | loss 8.2767 | lr 2.40e-04 | norm 1.704 | 1587 ms | 82.6k tok/s | ETA 0h03m
+step     6/152 | loss 8.1985 | lr 2.80e-04 | norm 1.673 | 1588 ms | 82.5k tok/s | ETA 0h03m
+step     7/152 | loss 8.1078 | lr 3.20e-04 | norm 1.612 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step     8/152 | loss 7.9442 | lr 3.60e-04 | norm 1.657 | 1590 ms | 82.5k tok/s | ETA 0h03m
+step     9/152 | loss 7.8183 | lr 4.00e-04 | norm 1.671 | 1588 ms | 82.5k tok/s | ETA 0h03m
+step    10/152 | loss 7.8066 | lr 4.40e-04 | norm 8.461 | 1593 ms | 82.3k tok/s | ETA 0h03m | GPU 60C 2580MHz 82W
+step    11/152 | loss 7.5514 | lr 4.80e-04 | norm 1.459 | 1588 ms | 82.5k tok/s | ETA 0h03m
+step    12/152 | loss 7.4316 | lr 5.20e-04 | norm 1.773 | 1591 ms | 82.4k tok/s | ETA 0h03m
+step    13/152 | loss 7.3421 | lr 5.60e-04 | norm 1.702 | 1589 ms | 82.5k tok/s | ETA 0h03m
+step    14/152 | loss 7.2269 | lr 6.00e-04 | norm 1.583 | 1588 ms | 82.6k tok/s | ETA 0h03m
+step    15/152 | loss 7.0660 | lr 6.40e-04 | norm 1.219 | 1592 ms | 82.3k tok/s | ETA 0h03m
+step    16/152 | loss 6.9939 | lr 6.80e-04 | norm 1.015 | 1592 ms | 82.4k tok/s | ETA 0h03m
+step    17/152 | loss 6.8806 | lr 7.20e-04 | norm 0.838 | 1596 ms | 82.1k tok/s | ETA 0h03m
+step    18/152 | loss 6.7861 | lr 7.60e-04 | norm 0.975 | 1594 ms | 82.2k tok/s | ETA 0h03m
+step    19/152 | loss 6.6405 | lr 8.00e-04 | norm 0.989 | 1592 ms | 82.3k tok/s | ETA 0h03m
+step    20/152 | loss 6.6947 | lr 8.00e-04 | norm 1.793 | 1594 ms | 82.2k tok/s | ETA 0h03m | GPU 64C 2565MHz 83W
+step    21/152 | loss 6.5876 | lr 8.00e-04 | norm 1.533 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    22/152 | loss 6.6408 | lr 8.00e-04 | norm 5.067 | 1592 ms | 82.3k tok/s | ETA 0h03m
+step    23/152 | loss 6.5489 | lr 7.99e-04 | norm 1.482 | 1591 ms | 82.4k tok/s | ETA 0h03m
+step    24/152 | loss 6.5622 | lr 7.98e-04 | norm 0.931 | 1596 ms | 82.1k tok/s | ETA 0h03m
+  eval @ step 25: val loss 6.4111 (tinystories 5.518  cosmopedia 7.172  simplewiki 6.994) | BLiMP 51.2% (670 pairs) | 1.7s
+step    25/152 | loss 6.4433 | lr 7.97e-04 | norm 0.828 | 1592 ms | 82.3k tok/s | ETA 0h03m
+step    26/152 | loss 6.4186 | lr 7.96e-04 | norm 0.822 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    27/152 | loss 6.3460 | lr 7.95e-04 | norm 0.632 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    28/152 | loss 6.1852 | lr 7.93e-04 | norm 0.610 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    29/152 | loss 6.1326 | lr 7.92e-04 | norm 1.018 | 1590 ms | 82.4k tok/s | ETA 0h03m
+step    30/152 | loss 6.1912 | lr 7.90e-04 | norm 1.464 | 1596 ms | 82.1k tok/s | ETA 0h03m | GPU 67C 2565MHz 85W
+step    31/152 | loss 6.0960 | lr 7.88e-04 | norm 0.563 | 1594 ms | 82.3k tok/s | ETA 0h03m
+step    32/152 | loss 6.1816 | lr 7.85e-04 | norm 0.818 | 1595 ms | 82.2k tok/s | ETA 0h03m
+step    33/152 | loss 5.9745 | lr 7.83e-04 | norm 1.084 | 1593 ms | 82.3k tok/s | ETA 0h03m
+step    34/152 | loss 5.9672 | lr 7.80e-04 | norm 1.462 | 1594 ms | 82.2k tok/s | ETA 0h03m
+step    35/152 | loss 5.9846 | lr 7.77e-04 | norm 0.991 | 1594 ms | 82.3k tok/s | ETA 0h03m
+step    36/152 | loss 5.9347 | lr 7.74e-04 | norm 0.805 | 1594 ms | 82.2k tok/s | ETA 0h03m
+step    37/152 | loss 5.7017 | lr 7.71e-04 | norm 0.832 | 1590 ms | 82.4k tok/s | ETA 0h03m
+step    38/152 | loss 5.7869 | lr 7.67e-04 | norm 0.657 | 1596 ms | 82.1k tok/s | ETA 0h03m
+step    39/152 | loss 5.6510 | lr 7.64e-04 | norm 0.688 | 1594 ms | 82.2k tok/s | ETA 0h02m
+step    40/152 | loss 5.7497 | lr 7.60e-04 | norm 0.513 | 1590 ms | 82.4k tok/s | ETA 0h02m | GPU 68C 2565MHz 85W
+step    41/152 | loss 5.6474 | lr 7.56e-04 | norm 0.629 | 1591 ms | 82.4k tok/s | ETA 0h02m
+step    42/152 | loss 5.7614 | lr 7.52e-04 | norm 0.794 | 1595 ms | 82.2k tok/s | ETA 0h02m
+step    43/152 | loss 5.5991 | lr 7.47e-04 | norm 1.040 | 1595 ms | 82.2k tok/s | ETA 0h02m
+step    44/152 | loss 5.5500 | lr 7.43e-04 | norm 0.547 | 1593 ms | 82.3k tok/s | ETA 0h02m
+step    45/152 | loss 5.4607 | lr 7.38e-04 | norm 0.405 | 1593 ms | 82.3k tok/s | ETA 0h02m
+step    46/152 | loss 5.4688 | lr 7.33e-04 | norm 0.688 | 1590 ms | 82.5k tok/s | ETA 0h02m
+step    47/152 | loss 5.5181 | lr 7.28e-04 | norm 0.720 | 1597 ms | 82.1k tok/s | ETA 0h02m
+step    48/152 | loss 5.3620 | lr 7.23e-04 | norm 0.380 | 1593 ms | 82.3k tok/s | ETA 0h02m
+step    49/152 | loss 5.2843 | lr 7.18e-04 | norm 0.588 | 1594 ms | 82.2k tok/s | ETA 0h02m
+  eval @ step 50: val loss 5.3986 (tinystories 4.307  cosmopedia 6.327  simplewiki 6.063) | BLiMP 50.6% (670 pairs) | 1.7s
+  samples @ step 50:
+    > Once upon a time, they looked, in the park. The little girl made a big smile, it was a little boy came to help. The bird was sad. The tree said. It was sad, "Look, "I don't help and were so sad. He li
+    > The sun is the new house. / The sky was a little girl. / *What are the ball and had playing away. / The town day, "The cat wanted to the house. She said, it was very happy with her! / One day, "Tom an
+    > Hello! My name is a big man and a time, but I would see her friends. / "That's find a little bird told the dog, "Mom, and said, you, "Can he played with his mom went to the park. Lily was happy. They 
+    > Dogs are animals that of its water back to be a new friends. But they found a great, and Tim's mom. /  / In the big time, the rock says, she wanted to the park. They tried to the fish. But the man and
+step    50/152 | loss 5.2520 | lr 7.12e-04 | norm 0.590 | 1649 ms | 79.5k tok/s | ETA 0h02m | GPU 69C 2565MHz 92W
+step    51/152 | loss 5.3457 | lr 7.06e-04 | norm 0.372 | 1596 ms | 82.1k tok/s | ETA 0h02m
+step    52/152 | loss 5.3603 | lr 7.01e-04 | norm 0.350 | 1591 ms | 82.4k tok/s | ETA 0h02m
+step    53/152 | loss 5.3283 | lr 6.95e-04 | norm 0.465 | 1594 ms | 82.2k tok/s | ETA 0h02m
+step    54/152 | loss 5.3181 | lr 6.88e-04 | norm 0.609 | 1589 ms | 82.5k tok/s | ETA 0h02m
+step    55/152 | loss 5.2435 | lr 6.82e-04 | norm 0.325 | 1598 ms | 82.0k tok/s | ETA 0h02m
+step    56/152 | loss 5.2393 | lr 6.76e-04 | norm 0.412 | 1592 ms | 82.3k tok/s | ETA 0h02m
+step    57/152 | loss 5.2474 | lr 6.69e-04 | norm 0.409 | 1591 ms | 82.4k tok/s | ETA 0h02m
+step    58/152 | loss 5.2184 | lr 6.63e-04 | norm 0.513 | 1595 ms | 82.2k tok/s | ETA 0h02m
+step    59/152 | loss 5.2744 | lr 6.56e-04 | norm 0.535 | 1590 ms | 82.5k tok/s | ETA 0h02m
+step    60/152 | loss 5.0730 | lr 6.49e-04 | norm 0.422 | 1594 ms | 82.2k tok/s | ETA 0h02m | GPU 72C 2565MHz 86W
+step    61/152 | loss 5.2156 | lr 6.42e-04 | norm 0.344 | 1594 ms | 82.2k tok/s | ETA 0h02m
+step    62/152 | loss 5.1810 | lr 6.35e-04 | norm 0.314 | 1592 ms | 82.4k tok/s | ETA 0h02m
+step    63/152 | loss 5.0425 | lr 6.27e-04 | norm 0.364 | 1594 ms | 82.2k tok/s | ETA 0h02m
+step    64/152 | loss 5.1317 | lr 6.20e-04 | norm 0.363 | 1594 ms | 82.2k tok/s | ETA 0h02m
+step    65/152 | loss 5.0604 | lr 6.13e-04 | norm 0.613 | 1593 ms | 82.3k tok/s | ETA 0h02m
+step    66/152 | loss 5.2302 | lr 6.05e-04 | norm 0.975 | 1594 ms | 82.2k tok/s | ETA 0h02m
+step    67/152 | loss 5.0682 | lr 5.97e-04 | norm 0.993 | 1592 ms | 82.3k tok/s | ETA 0h02m
+step    68/152 | loss 5.0400 | lr 5.90e-04 | norm 0.644 | 1592 ms | 82.3k tok/s | ETA 0h02m
+step    69/152 | loss 5.0404 | lr 5.82e-04 | norm 0.557 | 1591 ms | 82.4k tok/s | ETA 0h02m
+step    70/152 | loss 5.0105 | lr 5.74e-04 | norm 0.515 | 1593 ms | 82.3k tok/s | ETA 0h02m | GPU 73C 2565MHz 86W
+step    71/152 | loss 5.0919 | lr 5.66e-04 | norm 0.585 | 1592 ms | 82.3k tok/s | ETA 0h02m
+step    72/152 | loss 4.9654 | lr 5.58e-04 | norm 0.377 | 1588 ms | 82.5k tok/s | ETA 0h02m
+step    73/152 | loss 4.8794 | lr 5.50e-04 | norm 0.459 | 1592 ms | 82.3k tok/s | ETA 0h02m
+step    74/152 | loss 4.9007 | lr 5.41e-04 | norm 0.407 | 1593 ms | 82.3k tok/s | ETA 0h02m
+  eval @ step 75: val loss 4.9205 (tinystories 3.811  cosmopedia 5.863  simplewiki 5.612) | BLiMP 50.1% (670 pairs) | 1.7s
+step    75/152 | loss 4.8413 | lr 5.33e-04 | norm 0.340 | 1595 ms | 82.2k tok/s | ETA 0h02m
+step    76/152 | loss 4.9472 | lr 5.25e-04 | norm 0.400 | 1595 ms | 82.2k tok/s | ETA 0h01m
+step    77/152 | loss 4.8908 | lr 5.17e-04 | norm 0.376 | 1592 ms | 82.3k tok/s | ETA 0h01m
+step    78/152 | loss 4.9676 | lr 5.08e-04 | norm 0.374 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step    79/152 | loss 4.9240 | lr 5.00e-04 | norm 0.369 | 1590 ms | 82.5k tok/s | ETA 0h01m
+step    80/152 | loss 4.8118 | lr 4.91e-04 | norm 0.375 | 1597 ms | 82.1k tok/s | ETA 0h01m | GPU 74C 2565MHz 87W
+step    81/152 | loss 4.8469 | lr 4.83e-04 | norm 0.350 | 1595 ms | 82.2k tok/s | ETA 0h01m
+step    82/152 | loss 4.7982 | lr 4.74e-04 | norm 0.357 | 1594 ms | 82.2k tok/s | ETA 0h01m
+step    83/152 | loss 4.7894 | lr 4.66e-04 | norm 0.373 | 1592 ms | 82.3k tok/s | ETA 0h01m
+step    84/152 | loss 4.8015 | lr 4.57e-04 | norm 0.332 | 1594 ms | 82.2k tok/s | ETA 0h01m
+step    85/152 | loss 4.8707 | lr 4.49e-04 | norm 0.324 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step    86/152 | loss 4.8232 | lr 4.40e-04 | norm 0.388 | 1591 ms | 82.4k tok/s | ETA 0h01m
+step    87/152 | loss 4.7732 | lr 4.31e-04 | norm 0.337 | 1596 ms | 82.1k tok/s | ETA 0h01m
+step    88/152 | loss 4.6597 | lr 4.23e-04 | norm 0.361 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step    89/152 | loss 4.8553 | lr 4.14e-04 | norm 0.415 | 1592 ms | 82.3k tok/s | ETA 0h01m
+step    90/152 | loss 4.7061 | lr 4.06e-04 | norm 0.372 | 1595 ms | 82.2k tok/s | ETA 0h01m | GPU 72C 2565MHz 87W
+step    91/152 | loss 4.6486 | lr 3.97e-04 | norm 0.465 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step    92/152 | loss 4.6280 | lr 3.89e-04 | norm 0.556 | 1594 ms | 82.3k tok/s | ETA 0h01m
+step    93/152 | loss 4.7088 | lr 3.80e-04 | norm 0.749 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step    94/152 | loss 4.7392 | lr 3.72e-04 | norm 0.728 | 1590 ms | 82.4k tok/s | ETA 0h01m
+step    95/152 | loss 4.7700 | lr 3.63e-04 | norm 0.531 | 1596 ms | 82.1k tok/s | ETA 0h01m
+step    96/152 | loss 4.6309 | lr 3.55e-04 | norm 0.498 | 1589 ms | 82.5k tok/s | ETA 0h01m
+step    97/152 | loss 4.6227 | lr 3.47e-04 | norm 0.458 | 1595 ms | 82.2k tok/s | ETA 0h01m
+step    98/152 | loss 4.5927 | lr 3.39e-04 | norm 0.492 | 1596 ms | 82.1k tok/s | ETA 0h01m
+step    99/152 | loss 4.5384 | lr 3.30e-04 | norm 0.445 | 1594 ms | 82.2k tok/s | ETA 0h01m
+  eval @ step 100: val loss 4.6340 (tinystories 3.498  cosmopedia 5.599  simplewiki 5.414) | BLiMP 51.3% (670 pairs) | 1.7s
+  samples @ step 100:
+    > Once upon a time, there was a little girl named Tim. Tim loved to play with his friend, "A little boy came, Tim, what is a big forest to the sun. It was sad, so he went outside to play with. / The lit
+    > The sun is a new adventure. It was a soft tree with it. He was shining, but he liked to reach the water. She loved to go home, and his friends were very happy. / Her mom was done, "What are you nice t
+    > Hello! My name is a big man named Bobo, Lily saw a little boy named Spot. / "OhI want to play with me!" Lily said to the house and said, "Can I be friends!" It was so happy and tired. The rock was hap
+    > Dogs are animals that of different-her: / "WACEV - ISIRDET /  /  /  / RRDSR- 1: DHRA1970s /  /  / RNERP) /  /  / Step 201
+step   100/152 | loss 4.6861 | lr 3.22e-04 | norm 0.473 | 1635 ms | 80.2k tok/s | ETA 0h01m | GPU 74C 2565MHz 82W
+step   101/152 | loss 4.5197 | lr 3.14e-04 | norm 0.397 | 1594 ms | 82.2k tok/s | ETA 0h01m
+step   102/152 | loss 4.6121 | lr 3.06e-04 | norm 0.358 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step   103/152 | loss 4.7931 | lr 2.98e-04 | norm 0.427 | 1590 ms | 82.4k tok/s | ETA 0h01m
+step   104/152 | loss 4.6188 | lr 2.90e-04 | norm 0.367 | 1596 ms | 82.1k tok/s | ETA 0h01m
+step   105/152 | loss 4.6342 | lr 2.83e-04 | norm 0.463 | 1592 ms | 82.3k tok/s | ETA 0h01m
+step   106/152 | loss 4.6377 | lr 2.75e-04 | norm 0.422 | 1595 ms | 82.2k tok/s | ETA 0h01m
+step   107/152 | loss 4.5407 | lr 2.67e-04 | norm 0.489 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step   108/152 | loss 4.5813 | lr 2.60e-04 | norm 0.410 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step   109/152 | loss 4.6665 | lr 2.53e-04 | norm 0.369 | 1595 ms | 82.2k tok/s | ETA 0h01m
+step   110/152 | loss 4.6118 | lr 2.45e-04 | norm 0.368 | 1590 ms | 82.4k tok/s | ETA 0h01m | GPU 75C 2565MHz 87W
+step   111/152 | loss 4.4273 | lr 2.38e-04 | norm 0.403 | 1593 ms | 82.3k tok/s | ETA 0h01m
+step   112/152 | loss 4.6199 | lr 2.31e-04 | norm 0.397 | 1594 ms | 82.2k tok/s | ETA 0h01m
+step   113/152 | loss 4.6319 | lr 2.24e-04 | norm 0.353 | 1591 ms | 82.4k tok/s | ETA 0h01m
+step   114/152 | loss 4.5446 | lr 2.17e-04 | norm 0.386 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   115/152 | loss 4.4996 | lr 2.11e-04 | norm 0.325 | 1592 ms | 82.3k tok/s | ETA 0h00m
+step   116/152 | loss 4.5274 | lr 2.04e-04 | norm 0.375 | 1594 ms | 82.2k tok/s | ETA 0h00m
+step   117/152 | loss 4.5526 | lr 1.98e-04 | norm 0.299 | 1588 ms | 82.5k tok/s | ETA 0h00m
+step   118/152 | loss 4.5109 | lr 1.92e-04 | norm 0.394 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   119/152 | loss 4.5338 | lr 1.85e-04 | norm 0.362 | 1592 ms | 82.3k tok/s | ETA 0h00m
+step   120/152 | loss 4.5499 | lr 1.79e-04 | norm 0.371 | 1592 ms | 82.3k tok/s | ETA 0h00m | GPU 74C 2565MHz 87W
+step   121/152 | loss 4.5226 | lr 1.74e-04 | norm 0.368 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   122/152 | loss 4.4708 | lr 1.68e-04 | norm 0.365 | 1590 ms | 82.4k tok/s | ETA 0h00m
+step   123/152 | loss 4.4600 | lr 1.62e-04 | norm 0.353 | 1594 ms | 82.2k tok/s | ETA 0h00m
+step   124/152 | loss 4.3723 | lr 1.57e-04 | norm 0.360 | 1592 ms | 82.3k tok/s | ETA 0h00m
+  eval @ step 125: val loss 4.4655 (tinystories 3.329  cosmopedia 5.435  simplewiki 5.298) | BLiMP 51.9% (670 pairs) | 1.7s
+step   125/152 | loss 4.4246 | lr 1.52e-04 | norm 0.351 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   126/152 | loss 4.5575 | lr 1.47e-04 | norm 0.382 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   127/152 | loss 4.4243 | lr 1.42e-04 | norm 0.313 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   128/152 | loss 4.5066 | lr 1.37e-04 | norm 0.379 | 1590 ms | 82.4k tok/s | ETA 0h00m
+step   129/152 | loss 4.4371 | lr 1.33e-04 | norm 0.373 | 1594 ms | 82.2k tok/s | ETA 0h00m
+step   130/152 | loss 4.4215 | lr 1.28e-04 | norm 0.336 | 1591 ms | 82.4k tok/s | ETA 0h00m | GPU 75C 2565MHz 87W
+step   131/152 | loss 4.3730 | lr 1.24e-04 | norm 0.366 | 1591 ms | 82.4k tok/s | ETA 0h00m
+step   132/152 | loss 4.6320 | lr 1.20e-04 | norm 0.469 | 1596 ms | 82.1k tok/s | ETA 0h00m
+step   133/152 | loss 4.4092 | lr 1.16e-04 | norm 0.477 | 1592 ms | 82.3k tok/s | ETA 0h00m
+step   134/152 | loss 4.4804 | lr 1.13e-04 | norm 0.344 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   135/152 | loss 4.4843 | lr 1.09e-04 | norm 0.409 | 1590 ms | 82.4k tok/s | ETA 0h00m
+step   136/152 | loss 4.4986 | lr 1.06e-04 | norm 0.387 | 1588 ms | 82.5k tok/s | ETA 0h00m
+step   137/152 | loss 4.5142 | lr 1.03e-04 | norm 0.777 | 1596 ms | 82.1k tok/s | ETA 0h00m
+step   138/152 | loss 4.3185 | lr 9.98e-05 | norm 0.351 | 1596 ms | 82.1k tok/s | ETA 0h00m
+step   139/152 | loss 4.4595 | lr 9.71e-05 | norm 0.479 | 1592 ms | 82.3k tok/s | ETA 0h00m
+step   140/152 | loss 4.5610 | lr 9.46e-05 | norm 0.383 | 1591 ms | 82.4k tok/s | ETA 0h00m | GPU 75C 2565MHz 87W
+step   141/152 | loss 4.4493 | lr 9.23e-05 | norm 0.388 | 1594 ms | 82.2k tok/s | ETA 0h00m
+step   142/152 | loss 4.3689 | lr 9.01e-05 | norm 0.418 | 1591 ms | 82.4k tok/s | ETA 0h00m
+step   143/152 | loss 4.3479 | lr 8.82e-05 | norm 0.395 | 1596 ms | 82.1k tok/s | ETA 0h00m
+step   144/152 | loss 4.4792 | lr 8.65e-05 | norm 0.424 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   145/152 | loss 4.3437 | lr 8.50e-05 | norm 0.360 | 1593 ms | 82.3k tok/s | ETA 0h00m
+step   146/152 | loss 4.3270 | lr 8.37e-05 | norm 0.368 | 1594 ms | 82.2k tok/s | ETA 0h00m
+step   147/152 | loss 4.4543 | lr 8.25e-05 | norm 0.383 | 1592 ms | 82.3k tok/s | ETA 0h00m
+step   148/152 | loss 4.4799 | lr 8.16e-05 | norm 0.369 | 1592 ms | 82.3k tok/s | ETA 0h00m
+step   149/152 | loss 4.4942 | lr 8.09e-05 | norm 0.368 | 1590 ms | 82.4k tok/s | ETA 0h00m
+  eval @ step 150: val loss 4.3803 (tinystories 3.242  cosmopedia 5.350  simplewiki 5.206) | BLiMP 51.5% (670 pairs) | 1.7s
+  samples @ step 150:
+    > Once upon a time, there was a little girl named Tim. Tim loved to play with his friend, a little girl named Tim. Tim was hard with a big forest to the park. It was very happy to help him it. / One day
+    > The sun is a new role in A - a BAW, Burzm, Moraden, 2197, The Cuian Fela /  The man said, "That is a little girl! Can I have a little girl who might be a lot and a bit
+    > Hello! My name is a big man named Bobo, a little boy named Tom. They were happy and excited. They ran to the park and became good friends. / One day, a little dog met a little girl who went back to th
+    > Dogs are animals that of Cadhera, I'm called an Valit, AIRD. He was a lot of an dy-st-oronimal and his Runi. /  /  / The CRNE - A) / One day, a little girl named
+step   150/152 | loss 4.4628 | lr 8.04e-05 | norm 0.366 | 1627 ms | 80.5k tok/s | ETA 0h00m | GPU 74C 2565MHz 87W
+  eval @ step 151: val loss 4.3775 (tinystories 3.239  cosmopedia 5.347  simplewiki 5.205) | BLiMP 51.6% (670 pairs) | 1.7s
+  samples @ step 151:
+    > Once upon a time, there was a little girl named Tim. Tim loved to play with his friend, a little girl named Tim. Tim was hard with a rock. Tim would learn to go over to the bird. / Tom had a good job.
+    > The sun is a new role in A - a BAW, Burzm, Moraden, 2197, The Cuian Fela /  The man said, "That is a little girl! Can I have a book in the other sun? I have a bit
+    > Hello! My name is a big man named Bobo, a little boy named Tom. Spot lived in a big tree. He wanted to swim in the garden to find a walk. The dog was bad for them to have fun. / As Sam found a big tre
+    > Dogs are animals that of Madhera, I'm called an Valit, AIRD. He was a lot of an dy. /  / To be wanted to be a lot of a small, please / The CRecelar is a little girl named Lily, and she could
+step   151/152 | loss 4.4215 | lr 8.01e-05 | norm 0.350 | 1632 ms | 80.3k tok/s | ETA 0h00m
+finished 152 steps; final val loss 4.3746; saved runs\smoke/final.pt

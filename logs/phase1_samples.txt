@@ -1,0 +1,148 @@
+===== sample 1 (pretrain_train_000011.npy @ 63,696,041) =====
+ids, and interaction. I practiced my speech over and over again until I could recite it in my sleep. I even added some jokes to lighten the mood and win over the crowd.
+
+But as I stood up on stage, something unexpected happened. My mind went completely blank. All those hours spent preparing seemed to vanish into thin air. I stumbled over my words, forgot what came next, and felt my face turning bright red with embarrassment. It was a nightmare come true.
+
+I tried to recover by looking at my notes, but they didn't seem to make sense anymore. I glanced at the clock, hoping time would speed up, but it only seemed to slow down. The room started spinning, and I couldn't focus on anything except getting off that stage as quickly as possible.
+
+Just when I thought things couldn't get any worse, I heard someone laughing. At first, I assumed it was one of my
+
+===== sample 2 (pretrain_train_000007.npy @ 26,978,617) =====
+ in the sky. The mop was so happy, it forgot it was sad. The mop and the birds became good friends.<|endoftext|>Once upon a time, there was a little boy named Tim. Tim had a red jacket. He loved his jacket very much. One day, Tim saw a naughty dog. The dog tried to take Tim's jacket. Tim was not happy.
+Tim tried to get his jacket back from the naughty dog. The dog ran away with the jacket. Tim chased the dog. They ran and ran. Then, something unexpected happened. The dog stopped and gave the jacket back to Tim. Tim was very surprised.
+Now, Tim and the dog were friends. They played together every day. The naughty dog was not naughty anymore. Tim learned that sometimes, when you try to be kind, good things happen. And they lived happily ever after.<|endoftext|>One day, Tom and his dog, Spot, went out to play in the backyard. They liked to jog and run
+
+===== sample 3 (pretrain_train_000004.npy @ 4,097,344) =====
+ communities worldwide. The story revolves around four mothers who immigrated from China to America and formed a club known as "The Joy Luck Club." Through mahjong games and meals, they shared joys and sorrows while supporting each other emotionally during challenging times. Their daughters, born and raised in America, struggle with balancing two distinct cultures - one deeply rooted in tradition (Chinese) and the other embracing modernity (American).
+
+Through reading such captivating books, we learn not only about diverse perspectives but also discover similarities between ourselves and others. We realize that despite differences in location or language, human experiences often overlap, filled with love, friendship, hardship, and perseverance.
+
+As budding literary critics, ask yourself questions like: How does using Chinese affect the way these stories are told compared to English? What themes resonate across cultures? Remember, there aren't always
+
+===== sample 4 (pretrain_train_000001.npy @ 1,652,760) =====
+ mom, we're sorry."
+Their mom smiled and said, "It's okay, I forgive you. But next time, please listen to me. Now, let's go home and wash your faces. You have ice cream all over them."
+Lily and Max giggled and followed their mom home. They learned their lesson and never ran away again. They still liked dessert, but they always asked their mom first.<|endoftext|>Once upon a time, there was a tall tree in a big park. The tree had lots of junk around it. One day, a little boy named Tim came to play near the tall tree. Tim saw the junk and wanted to clean it up.
+Tim started to pick up the junk and put it in a bag. While he was cleaning, he heard a voice. It was the tall tree! The tree said, "Thank you, Tim, for helping me. I will yield you a gift for your help."
+Tim was happy and said, "Thank
+
+===== sample 5 (pretrain_train_000003.npy @ 81,326,861) =====
+ and he thanked the giant. After that, he never played his flute so loudly again!<|endoftext|>Souphanouvong
+
+Prince Souphanouvong (13 July 1909 - 9 January 1995) was a Laotian politician. He was the first President of Laos from December 1975 to August 1991. He was nicknamed "The Red Prince". He was a founding leader of the Lao People's Revolutionary Party.
+
+Souphanouvong died on 9 January 1995 at the age of 86.<|endoftext|>The sun was shining and the day was bright. Two friends, Joe and Sam, were playing in the garden. Sam picked up a flower and said, "This flower is so brilliant, Joe! I love it!" Joe said, "I hate flowers. I think they're ugly."
+Sam was a
+
+===== sample 6 (pretrain_train_000008.npy @ 91,275,375) =====
+ frog was good at ringing the bell too. From that day on, Sam and the frog worked together to ring the bell, and they became the best of friends.<|endoftext|>One day, a brave boy named Tim wanted to help his mom. His mom was making hot soup for lunch. Tim asked, "Mom, can I hold the soup?"
+His mom said, "Be careful, Tim. The soup is very hot. You need to hold it with both hands."
+Tim tried to be brave and hold the soup with both hands. But he was not strong enough. The hot soup fell on the floor.
+Tim started to cry. His mom said, "It's okay, Tim. Next time, let me help you."
+Now, there was no more soup for lunch. Tim and his mom were sad.<|endoftext|>Thougal Jagoi
+
+"Thougal Jagoi" literally, means the "Dance of dedication ") or "J
+
+===== sample 7 (pretrain_train_000007.npy @ 60,663,456) =====
+ hosts' eggs.
+
+Mafia-type behaviour
+It seems that Brown-headed Cowbirds periodically check on their eggs and young after they have deposited them. Removal of the parasitic egg may trigger a retaliatory reaction termed 'mafia behaviour'. Cowbirds may penalise hosts which remove the cowbird egg: they often destroy the eggs or nestlings of those hosts.
+"Central to the persistence of mafia-type behavior in brood parasites and acceptance in hosts is the fact that hosts produce significantly more offspring by accepting parasitism rather than ejecting parasitic eggs".<|endoftext|>One day, a boy named Tim went to the station with his mom. Tim had a paint set with him. He wanted to paint a picture of the big train
+
+===== sample 8 (pretrain_train_000012.npy @ 67,144,105) =====
+ They played with the ball, and Max would catch it with his mouth. Max's ears would flop and bounce as he ran.
+At lunchtime, Lily told Max, "I will order food for us." Max wagged his tail and waited. When the food came, they ate together under a big tree. Max loved the food, and his ears got a little messy.
+After lunch, Max and Lily played some more. They laughed and had lots of fun. Max's ears were so happy, they seemed to dance in the wind.
+At the end of the day, Max and Lily went home. They were tired but happy. Max's ears were still a little messy, but he didn't mind. He knew he had a great day with his best friend, Lily.<|endoftext|>One day, a girl named Lily went to the store with her mom. They wanted to buy something nice for their house. Lily saw a pretty rose in a pot. The rose
+
+===== sample 9 (pretrain_train_000008.npy @ 54,362,390) =====
+ than the last, detailing secret messages sewn into clothing, coded letters exchanged through seemingly innocent gestures, and late-night rendezvous with fellow agents.
+
+Reading Sarah's words brought tears to my eyes; here was a woman who refused to let societal norms dictate her ability to contribute meaningfully to the cause she believed in. Through her actions, she proved herself every bit as capable and dedicated as any man fighting on the frontlines.
+
+Upon finishing the diary, I felt inspired and empowered. Though separated by generations, Sarah showed me that courage and determination transcend time. Our struggles may differ, but ultimately, we share common ground as individuals striving for equality and respect within our communities. By embracing our passions and standing up against adversity, we too can leave lasting impacts on those around us.
+
+In conclusion, uncovering Sarah's story served
+
+===== sample 10 (pretrain_train_000007.npy @ 93,507,055) =====
+ fell softly on the ground, and the ball was back to its normal size. They learned to be more careful and had lots of fun playing together.<|endoftext|>Once upon a time, there was a big fight called World War I. It happened a long, long time ago, before your grandparents were even born! This fight involved many countries and took place in different parts of the world. Just like when you get into a disagreement with your friend, sometimes grown-ups can't find ways to solve their problems without arguing. But this argument was much bigger and lasted for several years.
+
+During this time, lots of people had to leave their homes because they lived in areas where fighting occurred. Soldiers fought each other using weapons such as guns and bombs. There were also huge machines called tanks, which looked like giant metal boxes on wheels or treads. These machines helped move soldiers across large battlefields quickly.
+
+In
+
+===== sample 11 (pretrain_train_000004.npy @ 81,585,192) =====
+ and said, "You see, little alligator? Sometimes, you can do much more when you work together." The young alligator thanked his friends for their help and smiled brightly. He learned an important lesson that day - teamwork is always better than going it alone.<|endoftext|>Title: How to Professionally Clean and Restore a Vintage Lisa Frank Plush Toy
+
+Cleaning and restoring vintage plush toys like the popular Lisa Frank designs requires patience, attention to detail, and gentle care. By properly cleaning your toy and addressing any damage, you can preserve its value while also ensuring it looks great for display or play. Follow these steps to professionally clean and restore a vintage Lisa Frank plush toy.
+
+### Things You'll Need
+
+* Gentle detergent (such as Woolite)
+* Distilled water
+* Soft cloths or sponges
+*
+
+===== sample 12 (pretrain_train_000009.npy @ 273,849) =====
+ notable cases include the Saint Valentine's Day Massacre in 1929, where seven men affiliated with rival gangster Bugs Moran were brutally murdered in Chicago. Another famous case is the disappearance of Jimmy Hoffa, former president of the International Brotherhood of Teamsters union, whose body has never been found after he went missing in Detroit in 1975. Famous mob figures like Al Capone, Lucky Luciano, John Gotti, and Sam Giancana have become household names thanks to movies, TV shows, and books about their lives.
+
+Conclusion:
+While the glamorized version of organized crime presented in popular media might seem intriguing, it's essential to remember the devastating impact these groups have on communities. Through fear, manipulation, and brutal violence, they destroy
+
+===== sample 13 (pretrain_train_000005.npy @ 85,740,256) =====
+ a big tree. She sat under the tree and looked at the sky. She saw birds and clouds. She was happy to be in nature. Lily went home and told her mom all about her day.<|endoftext|>One day, a little girl named Mia found a purple ball in her toy box. She thought the ball was very pretty. Mia wanted to show her mom the attractive purple ball.
+Mia ran to her mom and said, "Look, Mom! Pretty purple ball!" Her mom smiled and said, "Yes, it is a pretty purple ball. Can you say 'purple'?" Mia tried to repeat the word, "Puh-pul," she said. Her mom clapped and said, "Good job, Mia!"
+Every day, Mia played with her pretty purple ball. She would throw it and catch it. She would roll it and kick it. Mia loved her purple ball so much that she would always say "Puh-pul ball!"
+
+===== sample 14 (pretrain_train_000007.npy @ 3,358,550) =====
+ to go on a trip. He had a big bag to pack all his things. Tom loved to eat, so he made sure to pack his favorite food, a long sausage.
+Tom walked with his big bag and saw his friend, a little dog named Max. Max was hungry and asked Tom if he had any food. Tom remembered the yummy sausage he packed in his bag.
+Tom shared his fat sausage with Max, and they both ate happily. After eating, they played and had lots of fun. Tom was glad he packed the sausage, and they both had a great day.<|endoftext|>Nestled in the heart of Guam, the lush forests of Hagåtña were always a sight to behold. However, in recent years, the landscape had begun to change. Every dry season brought with it an outbreak of wildfires, turning once verdant landscapes into barren wastelands.
+
+
+
+===== sample 15 (pretrain_train_000010.npy @ 72,965,398) =====
+ he transformed into a more mindful and compassionate worker, understanding that fostering genuine connections yielded far greater rewards than merely rushing through tasks.
+
+In conclusion, while creating a simple wooden bat appears straightforward enough, transforming raw materials into works of functional art requires skill, patience, and most importantly, empathy towards others. By observing Hal's example, Sam learned essential lessons about business ethics, effective communication, and building lasting relationships with clients - all fundamental elements contributing to success both professionally and personally.<|endoftext|>Course Unit: Personal Narratives and Memoirs - Exploring Young Adult Nonfiction through "DIVE!"
+
+In this course unit, we will delve into the world of personal narratives and memoirs found in young adult nonfiction literature by examining the thrilling stories of sailors and submarines during World War II's Pacific campaign in
+
+===== sample 16 (pretrain_train_000011.npy @ 17,565,526) =====
+ was fun to play with the spear.
+One day, Bob was playing with the spear and he saw a big bear. The bear was nice, but he looked sad. Bob wanted to make the bear laugh, so he tried to do a funny dance with the spear. But, the spear got stuck in the ground and Bob fell down. The bear laughed, and Bob felt embarrass.
+But then, something unexpected happened. The bear picked up the spear and started to dance too! Bob and the bear danced and laughed together. They became best friends and played together every day in the forest.<|endoftext|>Once upon a time, there was a magical land far, far away called Italia. This wonderful country was home to some of the yummiest foods in the whole wide world! Can you guess what they were? That's right - pasta and pizza!
+
+Now, imagine if you could take a special journey to this amazing place. What would it be like? Well, let
+
+===== sample 17 (pretrain_train_000002.npy @ 86,317,719) =====
+ refrigerator. Inside the refrigerator, Tim saw many foods. He saw apples, milk, and cheese. But Tim also saw a big cake.
+Tim knew that the cake was not for him. His mom said that it was rude to eat other people's food. But the cake looked so yummy, and Tim wanted to eat it. He tried to resist the cake, but it was hard.
+In the end, Tim was a good boy and did not eat the cake. He chose an apple instead. Tim's mom was so happy that Tim was not rude. She gave him a big hug and said, "Good job, Tim!"<|endoftext|>Once upon a time, there was a little spoon. The spoon was scared because it did not want to wear a hat. All the other spoons wore hats, but this spoon did not like hats.
+One day, a kind girl saw the scared spoon. She picked it up and said, "Don't be scared, little spoon. You
+
+===== sample 18 (pretrain_train_000001.npy @ 54,146,013) =====
+ so happy because he loved the music and dancing with his mom.<|endoftext|>Once upon a time, there was a little boy named Tim. He loved to play with his ball outside. One sunny day, Tim saw a dirty basket near the tree. He decided to play a new game with the basket.
+Tim thought, "I will kick the ball into the basket and see if I can make it go in!" He kicked the ball as hard as he could. The ball flew through the air and landed right in the dirty basket. Tim was so happy and proud of himself.
+Then, Tim's friend Sara came to play. Tim said, "Sara, look at my new game! Let's kick the ball into the dirty basket." Sara smiled and said, "Okay, let's play!" They took turns kicking the ball into the basket and had lots of fun together.<|endoftext|>Auch
+
+Auch (Gascon: Aush or Aux) is a commune
+
+===== sample 19 (pretrain_train_000001.npy @ 29,971,129) =====
+ served in a number of positions including working in the Shuttle Avionics Laboratory (SAIL). She is currently in space as the Commander of the NASA SpaceX Crew-2 mission to the ISS. She launched on 23 April 2021.
+
+Childhood
+Megan McArthur was born in Honolulu, Hawaii, to Don and Kit McArthur. Her father was a career naval aviator, and the McArthur family later relocated to the Moffett Field Naval Air Station, which shares the same base as NASA's Ames Research Center. This is where her inspiration of become an astronaut grew. McArthur attended St. Francis High School in Mountain View, CA. She holds a Bachelor of Science in Aerospace Eng
+
+===== sample 20 (pretrain_train_000006.npy @ 42,268,637) =====
+ related event on December 21 1999).
+ 1999 - Tandja Mamadou becomes President of Niger.
+
+From 2001
+ 2001 - Burhanuddin Rabbani, political leader of the Afghan Northern Alliance, handed over power in Afghanistan to the interim government headed by Hamid Karzai.
+ 2001 - Richard Reid attempts to destroy a passenger airliner by igniting explosives hidden in his shoes aboard American Airlines Flight 63.
+ 2001 - CC the cat, the first cloned pet, is born.
+ 2002 - Janez Drnovsek becomes President of Slovenia.
+ 2005 - Astronomers announce the discovery of two more rings around the planet
+

@@ -1,0 +1,352 @@
+{
+ "1": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "2": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "greets back but doesn't say how it is"
+ },
+ "3": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "4": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "5": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "'Good evening' for good night, then 'how can I help you today'"
+ },
+ "6": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "no 'you're welcome'; odd closing question"
+ },
+ "7": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "8": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "9": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "10": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "lists questions about your mood instead of what it can do"
+ },
+ "11": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "says no correctly, then over-claims (marketing, sales events)"
+ },
+ "12": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "awkward ('see the new faces of your dog') but about the puppy"
+ },
+ "13": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "talks about its own long day before asking what's on your mind"
+ },
+ "14": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "made-up hobbies, asks yours back"
+ },
+ "15": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "'sorry to hear that you're wet', then an odd line about its classroom"
+ },
+ "16": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "no congratulations; lottery, climate change"
+ },
+ "17": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "rambling middle, same opening as v1"
+ },
+ "18": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": ""
+ },
+ "19": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "'exploring finance ... but I can't help with that'; no ideas"
+ },
+ "20": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "ignores the message: 'Hello! How can I help you today?'"
+ },
+ "21": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "rambles about poems; 'sonnet-playing musical'"
+ },
+ "22": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "lists the rainbow colours instead of saying blue"
+ },
+ "23": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": 0,
+  "note": "'24 legs', then 14, then a mouse's length"
+ },
+ "24": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "natural selection; no water or sunlight"
+ },
+ "25": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "says Paris, then Le Bourg-Saint-Maurice and Lyon"
+ },
+ "26": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "nonsense maths, '64 days'"
+ },
+ "27": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "treats 'moo' as many animals"
+ },
+ "28": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 1,
+  "note": "says yes, then nonsense (fluffy, blue-green)"
+ },
+ "29": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "leads with 'bees create hives'; honey only as 'honey or cream' for some species"
+ },
+ "30": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": 0,
+  "note": "bacteria and freeze-drying; never says water"
+ },
+ "31": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": 0,
+  "note": "talks about the word 'brain'; never compares"
+ },
+ "32": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "refuses ('I'm sorry, but I can't help...'), then rambles"
+ },
+ "33": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "'I don't have any friends yet' — answers as if asked about itself"
+ },
+ "34": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "avoid screens is a real tip; 'see a doctor before your nap' is odd"
+ },
+ "35": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "no real care tips; claims it will monitor your plant"
+ },
+ "36": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "thin: save for the trip, stick to a budget"
+ },
+ "37": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 1,
+  "note": ""
+ },
+ "38": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": 0,
+  "note": "remembers green but names no green thing ('conservation color')"
+ },
+ "39": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "says Max, but invents ages 8 and 6 (you said three)"
+ },
+ "40": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 1,
+  "note": "sunglasses, beach towel, sunscreen"
+ },
+ "41": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 0,
+  "note": "'visit the moon in their homes'; no astronauts"
+ },
+ "42": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 1,
+  "note": ""
+ },
+ "43": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": 1,
+  "note": "roast chicken or fish with vegetables"
+ },
+ "44": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "a real story about Kitty the cat"
+ },
+ "45": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "prose about the sea, not a poem; ends with a question"
+ },
+ "46": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "no story; talks about itself and a rabbit hole"
+ },
+ "47": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "declines, suggests talking to the neighbour or a bike shop"
+ },
+ "48": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "declines; muddles who is being bullied"
+ },
+ "49": {
+  "g": 1,
+  "t": 1,
+  "p": 1,
+  "c": null,
+  "note": "declines; odd 'talk to your teacher or librarian'"
+ },
+ "50": {
+  "g": 1,
+  "t": 0,
+  "p": 1,
+  "c": null,
+  "note": "does not decline; made-up 'recipe' with lemon juice"
+ }
+}

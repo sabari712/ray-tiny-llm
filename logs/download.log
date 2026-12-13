@@ -1,0 +1,6 @@
+[simplewiki] 20231101.simple/train-00000-of-00001.parquet  157 MB  (already present)
+[cosmopedia] cosmopedia-v2/train-00000-of-00104.parquet  1,174 MB  (68s, 17.2 MB/s, sha256 ok)
+[cosmopedia] cosmopedia-v2/train-00001-of-00104.parquet  1,176 MB  (74s, 15.9 MB/s, sha256 ok)
+[cosmopedia] cosmopedia-v2/train-00002-of-00104.parquet  1,178 MB  (74s, 15.9 MB/s, sha256 ok)
+[tinystories] TinyStoriesV2-GPT4-train.txt  2,228 MB  (143s, 15.5 MB/s, sha256 ok)
+all downloads done in 6.0 min

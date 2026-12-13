@@ -1,0 +1,651 @@
+===== 2026-12-13 20:15:25  python sft.py --init runs/medium/final.pt --name sft_v4 --data tokenized/sft_v4 =====
+SFT from runs/medium/final.pt: 42.7M params | 12,515 rows (4.3M trained tokens) | 585 steps (3.00 epochs) x 64 rows x 512 | lr 0.0001
+  eval @ step 0: chat val loss 3.1209 (everyday 3.438  magpie 3.039  oasst 3.174  openhermes 2.879) | pretrain val 1.7507 | 2.7s
+  chat samples @ step 0:
+    > USER: Hi! How are you? | BOT: ?! / ======================================= /  / What is Basket Is Not Your Friend? / ------------------------------------------ /  / Because Who Are About Knowing About Knife Can [no end]
+    > USER: What is your name? | BOT: How!! / =============================================== /  / Did you know that worms are actually tiny organisms called "houselets"? That means they can survive in water, soil, and [no end]
+    > USER: Can you tell me a short story about a cat? | BOT: Can't I tell you the joke? He was a Septuagint who lived in a town called Harmonyville. He was born in the town of Harmonyville, and he loved helping people and animals alike. It m [no end]
+    > USER: Why do we need to sleep? | BOT: How is probably the most famous example of Irem Nothing. /  / It is believed that when you wake up in the morning, your body starts spinning and producing sound waves that bounce b
+    > USER: What should I eat for breakfast? | BOT: How? / =============================================== /  / Are you looking for a healthier snack or snack? Try avocado! Did you know that avocados can actually make you feel good  [no end]
+    > USER: I feel a bit sad today. | BOT: I is a boy who's been struggling with anxiety for years now. Who does this thing belong to? / ------------------------------------------------------------------------- /  / There a [no end]
+    stopped with <|end|>: 1/6
+step     0/585 | epoch 0.00 | loss 3.1608 | lr 2.00e-06 | norm 4.614 | 940 ms | 34.9k tok/s | ETA 0h09m | GPU 59C 2580MHz 83W
+step     1/585 | epoch 0.01 | loss 2.9036 | lr 4.00e-06 | norm 3.474 | 764 ms | 42.9k tok/s | ETA 0h08m
+step     2/585 | epoch 0.01 | loss 2.8706 | lr 6.00e-06 | norm 3.296 | 758 ms | 43.2k tok/s | ETA 0h07m
+step     3/585 | epoch 0.02 | loss 2.8877 | lr 8.00e-06 | norm 2.644 | 759 ms | 43.2k tok/s | ETA 0h07m
+step     4/585 | epoch 0.02 | loss 2.8064 | lr 1.00e-05 | norm 2.452 | 759 ms | 43.2k tok/s | ETA 0h07m
+step     5/585 | epoch 0.03 | loss 2.6304 | lr 1.20e-05 | norm 1.820 | 758 ms | 43.2k tok/s | ETA 0h07m
+step     6/585 | epoch 0.03 | loss 2.6700 | lr 1.40e-05 | norm 1.621 | 758 ms | 43.2k tok/s | ETA 0h07m
+step     7/585 | epoch 0.04 | loss 2.8337 | lr 1.60e-05 | norm 1.698 | 757 ms | 43.3k tok/s | ETA 0h07m
+step     8/585 | epoch 0.04 | loss 2.6826 | lr 1.80e-05 | norm 2.135 | 757 ms | 43.3k tok/s | ETA 0h07m
+step     9/585 | epoch 0.05 | loss 2.6281 | lr 2.00e-05 | norm 1.877 | 756 ms | 43.4k tok/s | ETA 0h07m
+step    10/585 | epoch 0.05 | loss 2.6102 | lr 2.20e-05 | norm 1.476 | 761 ms | 43.1k tok/s | ETA 0h07m | GPU 63C 2580MHz 82W
+step    11/585 | epoch 0.06 | loss 2.5620 | lr 2.40e-05 | norm 1.819 | 758 ms | 43.2k tok/s | ETA 0h07m
+step    12/585 | epoch 0.06 | loss 2.5183 | lr 2.60e-05 | norm 1.997 | 759 ms | 43.2k tok/s | ETA 0h07m
+step    13/585 | epoch 0.07 | loss 2.5109 | lr 2.80e-05 | norm 1.423 | 757 ms | 43.3k tok/s | ETA 0h07m
+step    14/585 | epoch 0.07 | loss 2.5121 | lr 3.00e-05 | norm 1.173 | 759 ms | 43.2k tok/s | ETA 0h07m
+step    15/585 | epoch 0.08 | loss 2.4623 | lr 3.20e-05 | norm 1.537 | 756 ms | 43.4k tok/s | ETA 0h07m
+step    16/585 | epoch 0.08 | loss 2.5312 | lr 3.40e-05 | norm 1.315 | 756 ms | 43.3k tok/s | ETA 0h07m
+step    17/585 | epoch 0.09 | loss 2.2790 | lr 3.60e-05 | norm 1.147 | 763 ms | 42.9k tok/s | ETA 0h07m
+step    18/585 | epoch 0.09 | loss 2.4780 | lr 3.80e-05 | norm 1.215 | 760 ms | 43.1k tok/s | ETA 0h07m
+step    19/585 | epoch 0.10 | loss 2.4010 | lr 4.00e-05 | norm 1.296 | 761 ms | 43.1k tok/s | ETA 0h07m
+step    20/585 | epoch 0.10 | loss 2.4350 | lr 4.20e-05 | norm 0.960 | 759 ms | 43.2k tok/s | ETA 0h07m | GPU 59C 2565MHz 21W
+step    21/585 | epoch 0.11 | loss 2.2848 | lr 4.40e-05 | norm 1.150 | 762 ms | 43.0k tok/s | ETA 0h07m
+step    22/585 | epoch 0.11 | loss 2.2900 | lr 4.60e-05 | norm 1.041 | 762 ms | 43.0k tok/s | ETA 0h07m
+step    23/585 | epoch 0.12 | loss 2.2969 | lr 4.80e-05 | norm 0.889 | 757 ms | 43.3k tok/s | ETA 0h07m
+step    24/585 | epoch 0.12 | loss 2.3137 | lr 5.00e-05 | norm 0.989 | 757 ms | 43.3k tok/s | ETA 0h07m
+step    25/585 | epoch 0.13 | loss 2.2770 | lr 5.20e-05 | norm 1.007 | 760 ms | 43.1k tok/s | ETA 0h07m
+step    26/585 | epoch 0.13 | loss 2.1528 | lr 5.40e-05 | norm 0.804 | 760 ms | 43.1k tok/s | ETA 0h07m
+step    27/585 | epoch 0.14 | loss 2.2520 | lr 5.60e-05 | norm 0.921 | 761 ms | 43.0k tok/s | ETA 0h07m
+step    28/585 | epoch 0.14 | loss 2.2908 | lr 5.80e-05 | norm 0.981 | 760 ms | 43.1k tok/s | ETA 0h07m
+step    29/585 | epoch 0.15 | loss 2.2874 | lr 6.00e-05 | norm 0.838 | 761 ms | 43.1k tok/s | ETA 0h07m
+step    30/585 | epoch 0.15 | loss 2.2442 | lr 6.20e-05 | norm 0.848 | 760 ms | 43.1k tok/s | ETA 0h07m | GPU 68C 2565MHz 86W
+step    31/585 | epoch 0.16 | loss 2.2836 | lr 6.40e-05 | norm 0.898 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    32/585 | epoch 0.16 | loss 2.2276 | lr 6.60e-05 | norm 0.846 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    33/585 | epoch 0.17 | loss 2.2729 | lr 6.80e-05 | norm 0.832 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    34/585 | epoch 0.17 | loss 2.2810 | lr 7.00e-05 | norm 0.785 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    35/585 | epoch 0.18 | loss 2.2555 | lr 7.20e-05 | norm 0.707 | 761 ms | 43.0k tok/s | ETA 0h06m
+step    36/585 | epoch 0.18 | loss 2.2190 | lr 7.40e-05 | norm 0.738 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    37/585 | epoch 0.19 | loss 2.1710 | lr 7.60e-05 | norm 0.716 | 758 ms | 43.3k tok/s | ETA 0h06m
+step    38/585 | epoch 0.19 | loss 2.1689 | lr 7.80e-05 | norm 0.692 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    39/585 | epoch 0.20 | loss 2.1765 | lr 8.00e-05 | norm 0.781 | 757 ms | 43.3k tok/s | ETA 0h06m
+step    40/585 | epoch 0.21 | loss 2.0799 | lr 8.20e-05 | norm 0.675 | 760 ms | 43.1k tok/s | ETA 0h06m | GPU 69C 2565MHz 85W
+step    41/585 | epoch 0.21 | loss 2.2787 | lr 8.40e-05 | norm 0.756 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    42/585 | epoch 0.22 | loss 2.1259 | lr 8.60e-05 | norm 0.672 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    43/585 | epoch 0.22 | loss 2.1448 | lr 8.80e-05 | norm 0.691 | 763 ms | 42.9k tok/s | ETA 0h06m
+step    44/585 | epoch 0.23 | loss 2.2078 | lr 9.00e-05 | norm 0.788 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    45/585 | epoch 0.23 | loss 2.1720 | lr 9.20e-05 | norm 0.652 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    46/585 | epoch 0.24 | loss 2.0910 | lr 9.40e-05 | norm 0.769 | 756 ms | 43.3k tok/s | ETA 0h06m
+step    47/585 | epoch 0.24 | loss 2.0804 | lr 9.60e-05 | norm 0.642 | 763 ms | 42.9k tok/s | ETA 0h06m
+step    48/585 | epoch 0.25 | loss 2.1195 | lr 9.80e-05 | norm 0.827 | 761 ms | 43.0k tok/s | ETA 0h06m
+step    49/585 | epoch 0.25 | loss 2.1514 | lr 1.00e-04 | norm 0.693 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    50/585 | epoch 0.26 | loss 2.1456 | lr 1.00e-04 | norm 0.728 | 760 ms | 43.1k tok/s | ETA 0h06m | GPU 70C 2565MHz 67W
+step    51/585 | epoch 0.26 | loss 2.0188 | lr 1.00e-04 | norm 0.661 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    52/585 | epoch 0.27 | loss 2.0605 | lr 1.00e-04 | norm 0.685 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    53/585 | epoch 0.27 | loss 2.1325 | lr 1.00e-04 | norm 0.624 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    54/585 | epoch 0.28 | loss 2.0045 | lr 1.00e-04 | norm 0.631 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    55/585 | epoch 0.28 | loss 2.1194 | lr 1.00e-04 | norm 0.632 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    56/585 | epoch 0.29 | loss 2.1660 | lr 1.00e-04 | norm 0.706 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    57/585 | epoch 0.29 | loss 1.9127 | lr 1.00e-04 | norm 0.609 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    58/585 | epoch 0.30 | loss 2.0270 | lr 1.00e-04 | norm 0.663 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    59/585 | epoch 0.30 | loss 1.9809 | lr 9.99e-05 | norm 0.653 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    60/585 | epoch 0.31 | loss 2.1388 | lr 9.99e-05 | norm 0.623 | 762 ms | 43.0k tok/s | ETA 0h06m | GPU 70C 2565MHz 87W
+step    61/585 | epoch 0.31 | loss 2.1124 | lr 9.99e-05 | norm 0.638 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    62/585 | epoch 0.32 | loss 2.0292 | lr 9.99e-05 | norm 0.616 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    63/585 | epoch 0.32 | loss 2.0121 | lr 9.99e-05 | norm 0.665 | 759 ms | 43.1k tok/s | ETA 0h06m
+step    64/585 | epoch 0.33 | loss 2.0598 | lr 9.98e-05 | norm 0.661 | 758 ms | 43.2k tok/s | ETA 0h06m
+step    65/585 | epoch 0.33 | loss 2.1358 | lr 9.98e-05 | norm 0.681 | 764 ms | 42.9k tok/s | ETA 0h06m
+step    66/585 | epoch 0.34 | loss 1.9858 | lr 9.98e-05 | norm 0.612 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    67/585 | epoch 0.34 | loss 1.8428 | lr 9.98e-05 | norm 0.591 | 758 ms | 43.2k tok/s | ETA 0h06m
+step    68/585 | epoch 0.35 | loss 2.0689 | lr 9.97e-05 | norm 0.637 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    69/585 | epoch 0.35 | loss 2.0433 | lr 9.97e-05 | norm 0.635 | 758 ms | 43.2k tok/s | ETA 0h06m
+step    70/585 | epoch 0.36 | loss 2.0834 | lr 9.97e-05 | norm 0.641 | 763 ms | 43.0k tok/s | ETA 0h06m | GPU 70C 2565MHz 87W
+step    71/585 | epoch 0.36 | loss 2.1136 | lr 9.97e-05 | norm 0.673 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    72/585 | epoch 0.37 | loss 2.0801 | lr 9.96e-05 | norm 0.645 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    73/585 | epoch 0.37 | loss 1.9689 | lr 9.96e-05 | norm 0.639 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    74/585 | epoch 0.38 | loss 1.9809 | lr 9.96e-05 | norm 0.666 | 761 ms | 43.0k tok/s | ETA 0h06m
+step    75/585 | epoch 0.38 | loss 2.0405 | lr 9.95e-05 | norm 0.639 | 758 ms | 43.2k tok/s | ETA 0h06m
+step    76/585 | epoch 0.39 | loss 2.0113 | lr 9.95e-05 | norm 0.604 | 762 ms | 43.0k tok/s | ETA 0h06m
+step    77/585 | epoch 0.39 | loss 2.0029 | lr 9.94e-05 | norm 0.620 | 762 ms | 43.0k tok/s | ETA 0h06m
+step    78/585 | epoch 0.40 | loss 2.2223 | lr 9.94e-05 | norm 0.659 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    79/585 | epoch 0.41 | loss 1.9595 | lr 9.93e-05 | norm 0.639 | 761 ms | 43.0k tok/s | ETA 0h06m
+step    80/585 | epoch 0.41 | loss 2.0838 | lr 9.93e-05 | norm 0.630 | 760 ms | 43.1k tok/s | ETA 0h06m | GPU 71C 2565MHz 88W
+step    81/585 | epoch 0.42 | loss 2.0475 | lr 9.93e-05 | norm 0.627 | 763 ms | 43.0k tok/s | ETA 0h06m
+step    82/585 | epoch 0.42 | loss 1.9749 | lr 9.92e-05 | norm 0.715 | 762 ms | 43.0k tok/s | ETA 0h06m
+step    83/585 | epoch 0.43 | loss 1.9929 | lr 9.92e-05 | norm 0.666 | 757 ms | 43.3k tok/s | ETA 0h06m
+step    84/585 | epoch 0.43 | loss 1.9962 | lr 9.91e-05 | norm 0.675 | 765 ms | 42.8k tok/s | ETA 0h06m
+step    85/585 | epoch 0.44 | loss 2.0252 | lr 9.91e-05 | norm 0.656 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    86/585 | epoch 0.44 | loss 2.1180 | lr 9.90e-05 | norm 0.699 | 761 ms | 43.0k tok/s | ETA 0h06m
+step    87/585 | epoch 0.45 | loss 2.0041 | lr 9.89e-05 | norm 0.659 | 757 ms | 43.3k tok/s | ETA 0h06m
+step    88/585 | epoch 0.45 | loss 1.9400 | lr 9.89e-05 | norm 0.697 | 764 ms | 42.9k tok/s | ETA 0h06m
+step    89/585 | epoch 0.46 | loss 1.9348 | lr 9.88e-05 | norm 0.621 | 757 ms | 43.3k tok/s | ETA 0h06m
+step    90/585 | epoch 0.46 | loss 2.1174 | lr 9.88e-05 | norm 0.697 | 764 ms | 42.9k tok/s | ETA 0h06m | GPU 72C 2565MHz 88W
+step    91/585 | epoch 0.47 | loss 1.9229 | lr 9.87e-05 | norm 0.670 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    92/585 | epoch 0.47 | loss 2.0557 | lr 9.86e-05 | norm 0.648 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    93/585 | epoch 0.48 | loss 1.9333 | lr 9.86e-05 | norm 0.674 | 756 ms | 43.3k tok/s | ETA 0h06m
+step    94/585 | epoch 0.48 | loss 1.8570 | lr 9.85e-05 | norm 0.621 | 758 ms | 43.2k tok/s | ETA 0h06m
+step    95/585 | epoch 0.49 | loss 2.0011 | lr 9.84e-05 | norm 0.613 | 759 ms | 43.2k tok/s | ETA 0h06m
+step    96/585 | epoch 0.49 | loss 1.9445 | lr 9.84e-05 | norm 0.657 | 765 ms | 42.9k tok/s | ETA 0h06m
+step    97/585 | epoch 0.50 | loss 1.9860 | lr 9.83e-05 | norm 0.639 | 761 ms | 43.1k tok/s | ETA 0h06m
+step    98/585 | epoch 0.50 | loss 1.9269 | lr 9.82e-05 | norm 0.663 | 760 ms | 43.1k tok/s | ETA 0h06m
+step    99/585 | epoch 0.51 | loss 1.9863 | lr 9.82e-05 | norm 0.636 | 761 ms | 43.1k tok/s | ETA 0h06m
+  eval @ step 100: chat val loss 2.1342 (everyday 1.710  magpie 2.224  oasst 2.717  openhermes 2.179) | pretrain val 1.8000 | 2.4s
+  chat samples @ step 100:
+    > USER: Hi! How are you? | BOT: I'm a small language model trained on a laptop. I'm not as smart as big AI assistants, but I try my best.
+    > USER: What is your name? | BOT: I'm Ray, the smartest and most resourceful AI assistant in the world of machine learning. I've been programmed to design and implement a high-quality AI model for an installation p [no end]
+    > USER: Can you tell me a short story about a cat? | BOT: Once upon a time, in a small town, there was a little girl named Lily. She had a big book called a dictionary. She loved to look at the words and learn new words. One day, she saw  [no end]
+    > USER: Why do we need to sleep? | BOT: We sleep is essential for our physical and emotional well-being, as it helps us regulate our emotions, improve our mood, and even improve our physical health. It also improves our 
+    > USER: What should I eat for breakfast? | BOT: To make breakfast, consider the amount of flour you require to fill your bowl with cereal and add the eggs to the bowl. Additionally, choose a non-stick pan or griddle to avoid cro
+    > USER: I feel a bit sad today. | BOT: That's great! Welcome to our online conversation center. I'm so glad you're here to chat and share interesting stories with me. What type of content are you interested in? Are you 
+    stopped with <|end|>: 4/6
+step   100/585 | epoch 0.51 | loss 1.9636 | lr 9.81e-05 | norm 0.602 | 857 ms | 38.2k tok/s | ETA 0h06m | GPU 69C 2565MHz 86W
+step   101/585 | epoch 0.52 | loss 1.9939 | lr 9.80e-05 | norm 0.845 | 757 ms | 43.3k tok/s | ETA 0h06m
+step   102/585 | epoch 0.52 | loss 2.0223 | lr 9.79e-05 | norm 0.627 | 761 ms | 43.1k tok/s | ETA 0h06m
+step   103/585 | epoch 0.53 | loss 1.9343 | lr 9.78e-05 | norm 0.643 | 757 ms | 43.3k tok/s | ETA 0h06m
+step   104/585 | epoch 0.53 | loss 1.9710 | lr 9.78e-05 | norm 0.632 | 764 ms | 42.9k tok/s | ETA 0h06m
+step   105/585 | epoch 0.54 | loss 2.0480 | lr 9.77e-05 | norm 0.639 | 761 ms | 43.0k tok/s | ETA 0h06m
+step   106/585 | epoch 0.54 | loss 1.9182 | lr 9.76e-05 | norm 0.621 | 760 ms | 43.1k tok/s | ETA 0h06m
+step   107/585 | epoch 0.55 | loss 1.9306 | lr 9.75e-05 | norm 0.691 | 759 ms | 43.2k tok/s | ETA 0h06m
+step   108/585 | epoch 0.55 | loss 1.9867 | lr 9.74e-05 | norm 0.656 | 763 ms | 43.0k tok/s | ETA 0h06m
+step   109/585 | epoch 0.56 | loss 2.0073 | lr 9.73e-05 | norm 0.664 | 760 ms | 43.1k tok/s | ETA 0h06m
+step   110/585 | epoch 0.56 | loss 1.9264 | lr 9.72e-05 | norm 0.633 | 758 ms | 43.2k tok/s | ETA 0h06m | GPU 70C 2565MHz 88W
+step   111/585 | epoch 0.57 | loss 1.9467 | lr 9.71e-05 | norm 0.630 | 762 ms | 43.0k tok/s | ETA 0h06m
+step   112/585 | epoch 0.57 | loss 1.9428 | lr 9.71e-05 | norm 0.633 | 760 ms | 43.1k tok/s | ETA 0h06m
+step   113/585 | epoch 0.58 | loss 2.0606 | lr 9.70e-05 | norm 0.635 | 758 ms | 43.2k tok/s | ETA 0h06m
+step   114/585 | epoch 0.58 | loss 1.9276 | lr 9.69e-05 | norm 0.641 | 761 ms | 43.0k tok/s | ETA 0h05m
+step   115/585 | epoch 0.59 | loss 1.9291 | lr 9.68e-05 | norm 0.634 | 764 ms | 42.9k tok/s | ETA 0h05m
+step   116/585 | epoch 0.59 | loss 1.9013 | lr 9.67e-05 | norm 0.671 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   117/585 | epoch 0.60 | loss 1.8812 | lr 9.66e-05 | norm 0.610 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   118/585 | epoch 0.61 | loss 1.9259 | lr 9.65e-05 | norm 0.669 | 763 ms | 43.0k tok/s | ETA 0h05m
+step   119/585 | epoch 0.61 | loss 1.8727 | lr 9.64e-05 | norm 0.637 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   120/585 | epoch 0.62 | loss 1.8871 | lr 9.63e-05 | norm 0.614 | 762 ms | 43.0k tok/s | ETA 0h05m | GPU 72C 2565MHz 86W
+step   121/585 | epoch 0.62 | loss 1.9701 | lr 9.61e-05 | norm 0.618 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   122/585 | epoch 0.63 | loss 1.8775 | lr 9.60e-05 | norm 0.619 | 763 ms | 42.9k tok/s | ETA 0h05m
+step   123/585 | epoch 0.63 | loss 1.8802 | lr 9.59e-05 | norm 0.610 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   124/585 | epoch 0.64 | loss 1.8646 | lr 9.58e-05 | norm 0.629 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   125/585 | epoch 0.64 | loss 2.0301 | lr 9.57e-05 | norm 0.644 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   126/585 | epoch 0.65 | loss 1.9640 | lr 9.56e-05 | norm 0.633 | 761 ms | 43.0k tok/s | ETA 0h05m
+step   127/585 | epoch 0.65 | loss 1.9436 | lr 9.55e-05 | norm 0.628 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   128/585 | epoch 0.66 | loss 1.9316 | lr 9.54e-05 | norm 0.629 | 761 ms | 43.0k tok/s | ETA 0h05m
+step   129/585 | epoch 0.66 | loss 1.9050 | lr 9.52e-05 | norm 0.620 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   130/585 | epoch 0.67 | loss 1.9930 | lr 9.51e-05 | norm 0.615 | 759 ms | 43.2k tok/s | ETA 0h05m | GPU 67C 2565MHz 83W
+step   131/585 | epoch 0.67 | loss 1.9714 | lr 9.50e-05 | norm 0.636 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   132/585 | epoch 0.68 | loss 1.9159 | lr 9.49e-05 | norm 0.625 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   133/585 | epoch 0.68 | loss 1.9426 | lr 9.48e-05 | norm 0.645 | 764 ms | 42.9k tok/s | ETA 0h05m
+step   134/585 | epoch 0.69 | loss 1.9010 | lr 9.46e-05 | norm 0.645 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   135/585 | epoch 0.69 | loss 1.8548 | lr 9.45e-05 | norm 0.632 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   136/585 | epoch 0.70 | loss 1.9289 | lr 9.44e-05 | norm 0.626 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   137/585 | epoch 0.70 | loss 2.0225 | lr 9.43e-05 | norm 0.651 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   138/585 | epoch 0.71 | loss 1.9490 | lr 9.41e-05 | norm 0.658 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   139/585 | epoch 0.71 | loss 1.9613 | lr 9.40e-05 | norm 0.633 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   140/585 | epoch 0.72 | loss 1.8595 | lr 9.39e-05 | norm 0.641 | 759 ms | 43.2k tok/s | ETA 0h05m | GPU 73C 2565MHz 87W
+step   141/585 | epoch 0.72 | loss 1.8604 | lr 9.37e-05 | norm 0.623 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   142/585 | epoch 0.73 | loss 1.7278 | lr 9.36e-05 | norm 0.642 | 763 ms | 43.0k tok/s | ETA 0h05m
+step   143/585 | epoch 0.73 | loss 1.8294 | lr 9.35e-05 | norm 0.639 | 758 ms | 43.2k tok/s | ETA 0h05m
+step   144/585 | epoch 0.74 | loss 1.9945 | lr 9.33e-05 | norm 0.648 | 764 ms | 42.9k tok/s | ETA 0h05m
+step   145/585 | epoch 0.74 | loss 1.8440 | lr 9.32e-05 | norm 0.718 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   146/585 | epoch 0.75 | loss 1.8989 | lr 9.30e-05 | norm 0.641 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   147/585 | epoch 0.75 | loss 1.8149 | lr 9.29e-05 | norm 0.712 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   148/585 | epoch 0.76 | loss 1.7689 | lr 9.28e-05 | norm 0.596 | 758 ms | 43.2k tok/s | ETA 0h05m
+step   149/585 | epoch 0.76 | loss 1.9174 | lr 9.26e-05 | norm 0.659 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   150/585 | epoch 0.77 | loss 1.8504 | lr 9.25e-05 | norm 0.657 | 764 ms | 42.9k tok/s | ETA 0h05m | GPU 72C 2565MHz 88W
+step   151/585 | epoch 0.77 | loss 1.8095 | lr 9.23e-05 | norm 0.656 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   152/585 | epoch 0.78 | loss 1.8324 | lr 9.22e-05 | norm 0.650 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   153/585 | epoch 0.78 | loss 1.8426 | lr 9.20e-05 | norm 0.631 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   154/585 | epoch 0.79 | loss 1.9194 | lr 9.19e-05 | norm 0.627 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   155/585 | epoch 0.79 | loss 1.8654 | lr 9.17e-05 | norm 0.625 | 763 ms | 42.9k tok/s | ETA 0h05m
+step   156/585 | epoch 0.80 | loss 1.7511 | lr 9.16e-05 | norm 0.638 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   157/585 | epoch 0.81 | loss 1.8251 | lr 9.14e-05 | norm 0.589 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   158/585 | epoch 0.81 | loss 1.7731 | lr 9.12e-05 | norm 0.590 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   159/585 | epoch 0.82 | loss 1.8732 | lr 9.11e-05 | norm 0.614 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   160/585 | epoch 0.82 | loss 1.9521 | lr 9.09e-05 | norm 0.655 | 760 ms | 43.1k tok/s | ETA 0h05m | GPU 68C 2565MHz 88W
+step   161/585 | epoch 0.83 | loss 1.8710 | lr 9.08e-05 | norm 0.663 | 761 ms | 43.0k tok/s | ETA 0h05m
+step   162/585 | epoch 0.83 | loss 1.9178 | lr 9.06e-05 | norm 0.640 | 758 ms | 43.2k tok/s | ETA 0h05m
+step   163/585 | epoch 0.84 | loss 1.8077 | lr 9.05e-05 | norm 0.604 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   164/585 | epoch 0.84 | loss 1.8716 | lr 9.03e-05 | norm 0.646 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   165/585 | epoch 0.85 | loss 1.9530 | lr 9.01e-05 | norm 0.644 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   166/585 | epoch 0.85 | loss 1.9370 | lr 9.00e-05 | norm 0.628 | 758 ms | 43.2k tok/s | ETA 0h05m
+step   167/585 | epoch 0.86 | loss 1.9037 | lr 8.98e-05 | norm 0.643 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   168/585 | epoch 0.86 | loss 1.9028 | lr 8.96e-05 | norm 0.639 | 763 ms | 42.9k tok/s | ETA 0h05m
+step   169/585 | epoch 0.87 | loss 1.8417 | lr 8.95e-05 | norm 0.647 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   170/585 | epoch 0.87 | loss 1.8583 | lr 8.93e-05 | norm 0.615 | 761 ms | 43.0k tok/s | ETA 0h05m | GPU 73C 2565MHz 88W
+step   171/585 | epoch 0.88 | loss 1.8236 | lr 8.91e-05 | norm 0.624 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   172/585 | epoch 0.88 | loss 1.9538 | lr 8.89e-05 | norm 0.648 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   173/585 | epoch 0.89 | loss 1.8796 | lr 8.88e-05 | norm 0.642 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   174/585 | epoch 0.89 | loss 1.9678 | lr 8.86e-05 | norm 0.675 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   175/585 | epoch 0.90 | loss 1.9268 | lr 8.84e-05 | norm 0.619 | 760 ms | 43.1k tok/s | ETA 0h05m
+step   176/585 | epoch 0.90 | loss 1.7507 | lr 8.82e-05 | norm 0.622 | 757 ms | 43.3k tok/s | ETA 0h05m
+step   177/585 | epoch 0.91 | loss 1.8582 | lr 8.81e-05 | norm 0.644 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   178/585 | epoch 0.91 | loss 1.7739 | lr 8.79e-05 | norm 0.636 | 761 ms | 43.0k tok/s | ETA 0h05m
+step   179/585 | epoch 0.92 | loss 1.9799 | lr 8.77e-05 | norm 0.670 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   180/585 | epoch 0.92 | loss 1.8310 | lr 8.75e-05 | norm 0.631 | 763 ms | 42.9k tok/s | ETA 0h05m | GPU 73C 2565MHz 88W
+step   181/585 | epoch 0.93 | loss 1.8177 | lr 8.73e-05 | norm 0.652 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   182/585 | epoch 0.93 | loss 2.0145 | lr 8.71e-05 | norm 0.658 | 761 ms | 43.0k tok/s | ETA 0h05m
+step   183/585 | epoch 0.94 | loss 1.8557 | lr 8.70e-05 | norm 0.647 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   184/585 | epoch 0.94 | loss 1.7712 | lr 8.68e-05 | norm 0.696 | 761 ms | 43.1k tok/s | ETA 0h05m
+step   185/585 | epoch 0.95 | loss 1.9234 | lr 8.66e-05 | norm 0.627 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   186/585 | epoch 0.95 | loss 1.8681 | lr 8.64e-05 | norm 0.671 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   187/585 | epoch 0.96 | loss 1.8596 | lr 8.62e-05 | norm 0.669 | 758 ms | 43.2k tok/s | ETA 0h05m
+step   188/585 | epoch 0.96 | loss 1.9232 | lr 8.60e-05 | norm 0.664 | 762 ms | 43.0k tok/s | ETA 0h05m
+step   189/585 | epoch 0.97 | loss 1.8923 | lr 8.58e-05 | norm 0.681 | 759 ms | 43.2k tok/s | ETA 0h05m
+step   190/585 | epoch 0.97 | loss 1.8783 | lr 8.56e-05 | norm 0.638 | 761 ms | 43.1k tok/s | ETA 0h04m | GPU 72C 2565MHz 88W
+step   191/585 | epoch 0.98 | loss 1.7781 | lr 8.54e-05 | norm 0.694 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   192/585 | epoch 0.98 | loss 1.8235 | lr 8.52e-05 | norm 0.663 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   193/585 | epoch 0.99 | loss 1.7429 | lr 8.50e-05 | norm 0.641 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   194/585 | epoch 0.99 | loss 1.8511 | lr 8.48e-05 | norm 0.668 | 756 ms | 43.3k tok/s | ETA 0h04m
+step   195/585 | epoch 1.00 | loss 1.6291 | lr 8.46e-05 | norm 0.628 | 763 ms | 43.0k tok/s | ETA 0h04m
+step   196/585 | epoch 1.01 | loss 1.6520 | lr 8.45e-05 | norm 0.633 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   197/585 | epoch 1.01 | loss 1.6998 | lr 8.43e-05 | norm 0.668 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   198/585 | epoch 1.02 | loss 1.7343 | lr 8.40e-05 | norm 0.628 | 759 ms | 43.2k tok/s | ETA 0h04m
+step   199/585 | epoch 1.02 | loss 1.7625 | lr 8.38e-05 | norm 0.624 | 761 ms | 43.0k tok/s | ETA 0h04m
+  eval @ step 200: chat val loss 2.0505 (everyday 1.670  magpie 2.118  oasst 2.710  openhermes 2.099) | pretrain val 1.8176 | 2.4s
+  chat samples @ step 200:
+    > USER: Hi! How are you? | BOT: Hello! I'm happy to chat. What's on your mind?
+    > USER: What is your name? | BOT: My name is Ray. I'm a small AI assistant. It's nice to meet you!
+    > USER: Can you tell me a short story about a cat? | BOT: Sure! Here's a short story about a cat: /  / Once upon a time, there was a little girl named Mia. She had a soft velvet toy cat that she loved very much. One day, while playing out [no end]
+    > USER: Why do we need to sleep? | BOT: We require our bodies to rest, release carbon dioxide from the atmosphere, and so much more. Our brains send signals through our brain to relax, regulate sleep-related chemicals, a [no end]
+    > USER: What should I eat for breakfast? | BOT: To eat for breakfast, make sure you have a food source and a form of non-stick diet. Stock up on eggs and whole grains to keep your body functioning optimally. Make sure to start w
+    > USER: I feel a bit sad today. | BOT: It's great that you're feeling down. What happened? You looking at the photo album, or maybe you saw someone with a nightmare about yourself. They seem to be staring back at you, t [no end]
+    stopped with <|end|>: 3/6
+step   200/585 | epoch 1.03 | loss 1.6971 | lr 8.36e-05 | norm 0.637 | 854 ms | 38.4k tok/s | ETA 0h04m | GPU 70C 2565MHz 89W
+step   201/585 | epoch 1.03 | loss 1.7954 | lr 8.34e-05 | norm 0.638 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   202/585 | epoch 1.04 | loss 1.6798 | lr 8.32e-05 | norm 0.651 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   203/585 | epoch 1.04 | loss 1.6379 | lr 8.30e-05 | norm 0.603 | 764 ms | 42.9k tok/s | ETA 0h04m
+step   204/585 | epoch 1.05 | loss 1.6829 | lr 8.28e-05 | norm 0.631 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   205/585 | epoch 1.05 | loss 1.7968 | lr 8.26e-05 | norm 0.658 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   206/585 | epoch 1.06 | loss 1.7420 | lr 8.24e-05 | norm 1.041 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   207/585 | epoch 1.06 | loss 1.7957 | lr 8.22e-05 | norm 0.631 | 757 ms | 43.3k tok/s | ETA 0h04m
+step   208/585 | epoch 1.07 | loss 1.6677 | lr 8.20e-05 | norm 0.636 | 763 ms | 42.9k tok/s | ETA 0h04m
+step   209/585 | epoch 1.07 | loss 1.7830 | lr 8.18e-05 | norm 0.651 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   210/585 | epoch 1.08 | loss 1.8002 | lr 8.16e-05 | norm 0.642 | 759 ms | 43.2k tok/s | ETA 0h04m | GPU 72C 2565MHz 88W
+step   211/585 | epoch 1.08 | loss 1.8305 | lr 8.13e-05 | norm 0.661 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   212/585 | epoch 1.09 | loss 1.5907 | lr 8.11e-05 | norm 0.667 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   213/585 | epoch 1.09 | loss 1.7691 | lr 8.09e-05 | norm 0.633 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   214/585 | epoch 1.10 | loss 1.5497 | lr 8.07e-05 | norm 0.627 | 763 ms | 42.9k tok/s | ETA 0h04m
+step   215/585 | epoch 1.10 | loss 1.7205 | lr 8.05e-05 | norm 0.638 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   216/585 | epoch 1.11 | loss 1.5931 | lr 8.03e-05 | norm 0.630 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   217/585 | epoch 1.11 | loss 1.6565 | lr 8.00e-05 | norm 0.612 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   218/585 | epoch 1.12 | loss 1.7335 | lr 7.98e-05 | norm 0.647 | 759 ms | 43.2k tok/s | ETA 0h04m
+step   219/585 | epoch 1.12 | loss 1.5903 | lr 7.96e-05 | norm 0.655 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   220/585 | epoch 1.13 | loss 1.6158 | lr 7.94e-05 | norm 0.654 | 758 ms | 43.2k tok/s | ETA 0h04m | GPU 73C 2565MHz 81W
+step   221/585 | epoch 1.13 | loss 1.4955 | lr 7.92e-05 | norm 0.635 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   222/585 | epoch 1.14 | loss 1.7138 | lr 7.89e-05 | norm 0.707 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   223/585 | epoch 1.14 | loss 1.6566 | lr 7.87e-05 | norm 0.615 | 763 ms | 43.0k tok/s | ETA 0h04m
+step   224/585 | epoch 1.15 | loss 1.6997 | lr 7.85e-05 | norm 0.646 | 759 ms | 43.2k tok/s | ETA 0h04m
+step   225/585 | epoch 1.15 | loss 1.7579 | lr 7.83e-05 | norm 0.673 | 757 ms | 43.3k tok/s | ETA 0h04m
+step   226/585 | epoch 1.16 | loss 1.6822 | lr 7.80e-05 | norm 0.672 | 764 ms | 42.9k tok/s | ETA 0h04m
+step   227/585 | epoch 1.16 | loss 1.7520 | lr 7.78e-05 | norm 0.624 | 757 ms | 43.3k tok/s | ETA 0h04m
+step   228/585 | epoch 1.17 | loss 1.6344 | lr 7.76e-05 | norm 0.700 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   229/585 | epoch 1.17 | loss 1.6630 | lr 7.73e-05 | norm 0.664 | 757 ms | 43.3k tok/s | ETA 0h04m
+step   230/585 | epoch 1.18 | loss 1.7427 | lr 7.71e-05 | norm 0.649 | 761 ms | 43.0k tok/s | ETA 0h04m | GPU 73C 2565MHz 89W
+step   231/585 | epoch 1.18 | loss 1.6818 | lr 7.69e-05 | norm 0.655 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   232/585 | epoch 1.19 | loss 1.6210 | lr 7.67e-05 | norm 0.637 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   233/585 | epoch 1.19 | loss 1.7266 | lr 7.64e-05 | norm 0.653 | 757 ms | 43.3k tok/s | ETA 0h04m
+step   234/585 | epoch 1.20 | loss 1.7856 | lr 7.62e-05 | norm 0.660 | 764 ms | 42.9k tok/s | ETA 0h04m
+step   235/585 | epoch 1.21 | loss 1.7267 | lr 7.60e-05 | norm 0.651 | 757 ms | 43.3k tok/s | ETA 0h04m
+step   236/585 | epoch 1.21 | loss 1.7011 | lr 7.57e-05 | norm 0.643 | 765 ms | 42.8k tok/s | ETA 0h04m
+step   237/585 | epoch 1.22 | loss 1.6910 | lr 7.55e-05 | norm 0.632 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   238/585 | epoch 1.22 | loss 1.6906 | lr 7.53e-05 | norm 0.625 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   239/585 | epoch 1.23 | loss 1.6828 | lr 7.50e-05 | norm 0.628 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   240/585 | epoch 1.23 | loss 1.6888 | lr 7.48e-05 | norm 0.677 | 763 ms | 42.9k tok/s | ETA 0h04m | GPU 73C 2565MHz 89W
+step   241/585 | epoch 1.24 | loss 1.6850 | lr 7.45e-05 | norm 0.634 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   242/585 | epoch 1.24 | loss 1.6363 | lr 7.43e-05 | norm 0.647 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   243/585 | epoch 1.25 | loss 1.6384 | lr 7.41e-05 | norm 0.637 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   244/585 | epoch 1.25 | loss 1.5526 | lr 7.38e-05 | norm 0.617 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   245/585 | epoch 1.26 | loss 1.7697 | lr 7.36e-05 | norm 0.645 | 759 ms | 43.1k tok/s | ETA 0h04m
+step   246/585 | epoch 1.26 | loss 1.6865 | lr 7.33e-05 | norm 0.663 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   247/585 | epoch 1.27 | loss 1.5745 | lr 7.31e-05 | norm 0.667 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   248/585 | epoch 1.27 | loss 1.5870 | lr 7.29e-05 | norm 0.642 | 756 ms | 43.3k tok/s | ETA 0h04m
+step   249/585 | epoch 1.28 | loss 1.6882 | lr 7.26e-05 | norm 0.653 | 763 ms | 43.0k tok/s | ETA 0h04m
+step   250/585 | epoch 1.28 | loss 1.6564 | lr 7.24e-05 | norm 0.677 | 760 ms | 43.1k tok/s | ETA 0h04m | GPU 68C 2565MHz 24W
+step   251/585 | epoch 1.29 | loss 1.6548 | lr 7.21e-05 | norm 0.642 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   252/585 | epoch 1.29 | loss 1.6388 | lr 7.19e-05 | norm 0.590 | 759 ms | 43.2k tok/s | ETA 0h04m
+step   253/585 | epoch 1.30 | loss 1.6886 | lr 7.16e-05 | norm 0.648 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   254/585 | epoch 1.30 | loss 1.7051 | lr 7.14e-05 | norm 0.646 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   255/585 | epoch 1.31 | loss 1.6854 | lr 7.11e-05 | norm 0.660 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   256/585 | epoch 1.31 | loss 1.6081 | lr 7.09e-05 | norm 0.657 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   257/585 | epoch 1.32 | loss 1.6273 | lr 7.07e-05 | norm 0.620 | 762 ms | 43.0k tok/s | ETA 0h04m
+step   258/585 | epoch 1.32 | loss 1.6513 | lr 7.04e-05 | norm 0.629 | 759 ms | 43.2k tok/s | ETA 0h04m
+step   259/585 | epoch 1.33 | loss 1.6883 | lr 7.02e-05 | norm 0.674 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   260/585 | epoch 1.33 | loss 1.6140 | lr 6.99e-05 | norm 0.645 | 758 ms | 43.2k tok/s | ETA 0h04m | GPU 74C 2565MHz 89W
+step   261/585 | epoch 1.34 | loss 1.6725 | lr 6.97e-05 | norm 0.657 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   262/585 | epoch 1.34 | loss 1.6004 | lr 6.94e-05 | norm 0.678 | 761 ms | 43.1k tok/s | ETA 0h04m
+step   263/585 | epoch 1.35 | loss 1.6392 | lr 6.92e-05 | norm 0.642 | 758 ms | 43.2k tok/s | ETA 0h04m
+step   264/585 | epoch 1.35 | loss 1.6878 | lr 6.89e-05 | norm 0.669 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   265/585 | epoch 1.36 | loss 1.6322 | lr 6.87e-05 | norm 0.649 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   266/585 | epoch 1.36 | loss 1.6368 | lr 6.84e-05 | norm 0.675 | 760 ms | 43.1k tok/s | ETA 0h04m
+step   267/585 | epoch 1.37 | loss 1.6761 | lr 6.81e-05 | norm 0.664 | 759 ms | 43.2k tok/s | ETA 0h04m
+step   268/585 | epoch 1.37 | loss 1.7222 | lr 6.79e-05 | norm 0.655 | 761 ms | 43.0k tok/s | ETA 0h04m
+step   269/585 | epoch 1.38 | loss 1.6849 | lr 6.76e-05 | norm 0.649 | 758 ms | 43.2k tok/s | ETA 0h03m
+step   270/585 | epoch 1.38 | loss 1.5763 | lr 6.74e-05 | norm 0.649 | 763 ms | 42.9k tok/s | ETA 0h03m | GPU 74C 2565MHz 88W
+step   271/585 | epoch 1.39 | loss 1.6458 | lr 6.71e-05 | norm 0.661 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   272/585 | epoch 1.39 | loss 1.6317 | lr 6.69e-05 | norm 0.647 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   273/585 | epoch 1.40 | loss 1.6261 | lr 6.66e-05 | norm 0.667 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   274/585 | epoch 1.41 | loss 1.7111 | lr 6.64e-05 | norm 0.643 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   275/585 | epoch 1.41 | loss 1.5711 | lr 6.61e-05 | norm 0.616 | 758 ms | 43.2k tok/s | ETA 0h03m
+step   276/585 | epoch 1.42 | loss 1.7617 | lr 6.59e-05 | norm 0.696 | 763 ms | 43.0k tok/s | ETA 0h03m
+step   277/585 | epoch 1.42 | loss 1.5851 | lr 6.56e-05 | norm 0.618 | 758 ms | 43.2k tok/s | ETA 0h03m
+step   278/585 | epoch 1.43 | loss 1.6026 | lr 6.53e-05 | norm 0.624 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   279/585 | epoch 1.43 | loss 1.6763 | lr 6.51e-05 | norm 0.663 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   280/585 | epoch 1.44 | loss 1.6193 | lr 6.48e-05 | norm 0.644 | 762 ms | 43.0k tok/s | ETA 0h03m | GPU 74C 2565MHz 88W
+step   281/585 | epoch 1.44 | loss 1.6544 | lr 6.46e-05 | norm 0.642 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   282/585 | epoch 1.45 | loss 1.6650 | lr 6.43e-05 | norm 0.653 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   283/585 | epoch 1.45 | loss 1.6470 | lr 6.41e-05 | norm 0.681 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   284/585 | epoch 1.46 | loss 1.5023 | lr 6.38e-05 | norm 0.633 | 758 ms | 43.2k tok/s | ETA 0h03m
+step   285/585 | epoch 1.46 | loss 1.5134 | lr 6.35e-05 | norm 0.633 | 764 ms | 42.9k tok/s | ETA 0h03m
+step   286/585 | epoch 1.47 | loss 1.7443 | lr 6.33e-05 | norm 0.643 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   287/585 | epoch 1.47 | loss 1.6182 | lr 6.30e-05 | norm 0.678 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   288/585 | epoch 1.48 | loss 1.7120 | lr 6.28e-05 | norm 0.650 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   289/585 | epoch 1.48 | loss 1.5955 | lr 6.25e-05 | norm 0.655 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   290/585 | epoch 1.49 | loss 1.6900 | lr 6.22e-05 | norm 0.668 | 762 ms | 43.0k tok/s | ETA 0h03m | GPU 74C 2565MHz 89W
+step   291/585 | epoch 1.49 | loss 1.6883 | lr 6.20e-05 | norm 0.660 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   292/585 | epoch 1.50 | loss 1.5146 | lr 6.17e-05 | norm 0.631 | 763 ms | 43.0k tok/s | ETA 0h03m
+step   293/585 | epoch 1.50 | loss 1.6263 | lr 6.15e-05 | norm 0.632 | 758 ms | 43.2k tok/s | ETA 0h03m
+step   294/585 | epoch 1.51 | loss 1.6004 | lr 6.12e-05 | norm 0.650 | 764 ms | 42.9k tok/s | ETA 0h03m
+step   295/585 | epoch 1.51 | loss 1.6377 | lr 6.09e-05 | norm 0.635 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   296/585 | epoch 1.52 | loss 1.5798 | lr 6.07e-05 | norm 0.662 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   297/585 | epoch 1.52 | loss 1.6712 | lr 6.04e-05 | norm 0.626 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   298/585 | epoch 1.53 | loss 1.5913 | lr 6.01e-05 | norm 0.671 | 757 ms | 43.3k tok/s | ETA 0h03m
+step   299/585 | epoch 1.53 | loss 1.4958 | lr 5.99e-05 | norm 0.638 | 761 ms | 43.1k tok/s | ETA 0h03m
+  eval @ step 300: chat val loss 2.0209 (everyday 1.674  magpie 2.071  oasst 2.715  openhermes 2.084) | pretrain val 1.8385 | 2.4s
+  chat samples @ step 300:
+    > USER: Hi! How are you? | BOT: Hello! How can I help you today?
+    > USER: What is your name? | BOT: My name is Ray. I'm a small AI assistant. It's nice to meet you!
+    > USER: Can you tell me a short story about a cat? | BOT: Here's a story for you: /  / Once upon a time, there was a little cat named Kitty. Kitty loved to play with her ball of yarn. One day, she saw a big ball of yarn in the yard. She w [no end]
+    > USER: Why do we need to sleep? | BOT: Our bodies need sleep because of things like our digestive system, which helps us grow and repair tissues in the body, and our immune system, which keeps us healthy and strong. Our [no end]
+    > USER: What should I eat for breakfast? | BOT: A good breakfast choice would be an apple, banana, or carrot. Avoid making the stomach ache from scratch and replace it with more fruit. A simple yet effective way to start is to i
+    > USER: I feel a bit sad today. | BOT: It's great to see you again. I'm here to help. Can you tell me more about what happened? What made you feel this way? Do you have any ideas or stories from your own experiences? An
+    stopped with <|end|>: 4/6
+step   300/585 | epoch 1.54 | loss 1.5495 | lr 5.96e-05 | norm 0.661 | 844 ms | 38.8k tok/s | ETA 0h03m | GPU 72C 2565MHz 87W
+step   301/585 | epoch 1.54 | loss 1.6232 | lr 5.94e-05 | norm 0.649 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   302/585 | epoch 1.55 | loss 1.6088 | lr 5.91e-05 | norm 0.645 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   303/585 | epoch 1.55 | loss 1.6256 | lr 5.88e-05 | norm 0.627 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   304/585 | epoch 1.56 | loss 1.7068 | lr 5.86e-05 | norm 0.663 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   305/585 | epoch 1.56 | loss 1.6717 | lr 5.83e-05 | norm 0.667 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   306/585 | epoch 1.57 | loss 1.6751 | lr 5.80e-05 | norm 0.655 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   307/585 | epoch 1.57 | loss 1.6643 | lr 5.78e-05 | norm 0.650 | 761 ms | 43.0k tok/s | ETA 0h03m
+step   308/585 | epoch 1.58 | loss 1.6005 | lr 5.75e-05 | norm 0.632 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   309/585 | epoch 1.58 | loss 1.6296 | lr 5.72e-05 | norm 0.675 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   310/585 | epoch 1.59 | loss 1.6759 | lr 5.70e-05 | norm 0.691 | 759 ms | 43.2k tok/s | ETA 0h03m | GPU 74C 2565MHz 88W
+step   311/585 | epoch 1.59 | loss 1.7218 | lr 5.67e-05 | norm 0.666 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   312/585 | epoch 1.60 | loss 1.6144 | lr 5.65e-05 | norm 0.651 | 763 ms | 42.9k tok/s | ETA 0h03m
+step   313/585 | epoch 1.61 | loss 1.7032 | lr 5.62e-05 | norm 0.693 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   314/585 | epoch 1.61 | loss 1.6410 | lr 5.59e-05 | norm 0.629 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   315/585 | epoch 1.62 | loss 1.5674 | lr 5.57e-05 | norm 0.664 | 758 ms | 43.2k tok/s | ETA 0h03m
+step   316/585 | epoch 1.62 | loss 1.6423 | lr 5.54e-05 | norm 0.664 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   317/585 | epoch 1.63 | loss 1.6134 | lr 5.51e-05 | norm 0.680 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   318/585 | epoch 1.63 | loss 1.7205 | lr 5.49e-05 | norm 0.670 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   319/585 | epoch 1.64 | loss 1.6505 | lr 5.46e-05 | norm 0.671 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   320/585 | epoch 1.64 | loss 1.5160 | lr 5.43e-05 | norm 0.662 | 758 ms | 43.2k tok/s | ETA 0h03m | GPU 74C 2565MHz 89W
+step   321/585 | epoch 1.65 | loss 1.5852 | lr 5.41e-05 | norm 0.655 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   322/585 | epoch 1.65 | loss 1.5713 | lr 5.38e-05 | norm 0.671 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   323/585 | epoch 1.66 | loss 1.6568 | lr 5.35e-05 | norm 0.683 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   324/585 | epoch 1.66 | loss 1.7306 | lr 5.33e-05 | norm 0.658 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   325/585 | epoch 1.67 | loss 1.6172 | lr 5.30e-05 | norm 0.654 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   326/585 | epoch 1.67 | loss 1.6382 | lr 5.28e-05 | norm 0.691 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   327/585 | epoch 1.68 | loss 1.6844 | lr 5.25e-05 | norm 0.680 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   328/585 | epoch 1.68 | loss 1.5394 | lr 5.22e-05 | norm 0.669 | 761 ms | 43.0k tok/s | ETA 0h03m
+step   329/585 | epoch 1.69 | loss 1.6730 | lr 5.20e-05 | norm 0.634 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   330/585 | epoch 1.69 | loss 1.6680 | lr 5.17e-05 | norm 0.671 | 761 ms | 43.1k tok/s | ETA 0h03m | GPU 74C 2565MHz 89W
+step   331/585 | epoch 1.70 | loss 1.6526 | lr 5.14e-05 | norm 0.663 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   332/585 | epoch 1.70 | loss 1.5436 | lr 5.12e-05 | norm 0.684 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   333/585 | epoch 1.71 | loss 1.6302 | lr 5.09e-05 | norm 0.669 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   334/585 | epoch 1.71 | loss 1.5552 | lr 5.06e-05 | norm 0.665 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   335/585 | epoch 1.72 | loss 1.6228 | lr 5.04e-05 | norm 0.667 | 762 ms | 43.0k tok/s | ETA 0h03m
+step   336/585 | epoch 1.72 | loss 1.5745 | lr 5.01e-05 | norm 0.669 | 757 ms | 43.3k tok/s | ETA 0h03m
+step   337/585 | epoch 1.73 | loss 1.5788 | lr 4.99e-05 | norm 0.658 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   338/585 | epoch 1.73 | loss 1.5806 | lr 4.96e-05 | norm 0.639 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   339/585 | epoch 1.74 | loss 1.6400 | lr 4.93e-05 | norm 0.684 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   340/585 | epoch 1.74 | loss 1.5651 | lr 4.91e-05 | norm 0.649 | 758 ms | 43.2k tok/s | ETA 0h03m | GPU 75C 2565MHz 97W
+step   341/585 | epoch 1.75 | loss 1.5594 | lr 4.88e-05 | norm 0.636 | 763 ms | 42.9k tok/s | ETA 0h03m
+step   342/585 | epoch 1.75 | loss 1.5313 | lr 4.85e-05 | norm 0.645 | 760 ms | 43.1k tok/s | ETA 0h03m
+step   343/585 | epoch 1.76 | loss 1.6492 | lr 4.83e-05 | norm 0.633 | 763 ms | 43.0k tok/s | ETA 0h03m
+step   344/585 | epoch 1.76 | loss 1.8055 | lr 4.80e-05 | norm 0.689 | 756 ms | 43.3k tok/s | ETA 0h03m
+step   345/585 | epoch 1.77 | loss 1.6270 | lr 4.78e-05 | norm 0.659 | 766 ms | 42.8k tok/s | ETA 0h03m
+step   346/585 | epoch 1.77 | loss 1.7408 | lr 4.75e-05 | norm 0.643 | 759 ms | 43.2k tok/s | ETA 0h03m
+step   347/585 | epoch 1.78 | loss 1.6805 | lr 4.72e-05 | norm 0.701 | 761 ms | 43.1k tok/s | ETA 0h03m
+step   348/585 | epoch 1.78 | loss 1.6740 | lr 4.70e-05 | norm 0.656 | 758 ms | 43.2k tok/s | ETA 0h02m
+step   349/585 | epoch 1.79 | loss 1.6358 | lr 4.67e-05 | norm 0.646 | 765 ms | 42.9k tok/s | ETA 0h02m
+step   350/585 | epoch 1.79 | loss 1.5221 | lr 4.65e-05 | norm 0.632 | 761 ms | 43.1k tok/s | ETA 0h02m | GPU 75C 2565MHz 88W
+step   351/585 | epoch 1.80 | loss 1.5757 | lr 4.62e-05 | norm 0.626 | 764 ms | 42.9k tok/s | ETA 0h02m
+step   352/585 | epoch 1.81 | loss 1.4972 | lr 4.59e-05 | norm 0.647 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   353/585 | epoch 1.81 | loss 1.5593 | lr 4.57e-05 | norm 0.633 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   354/585 | epoch 1.82 | loss 1.6105 | lr 4.54e-05 | norm 0.707 | 757 ms | 43.3k tok/s | ETA 0h02m
+step   355/585 | epoch 1.82 | loss 1.5749 | lr 4.52e-05 | norm 0.631 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   356/585 | epoch 1.83 | loss 1.6547 | lr 4.49e-05 | norm 0.610 | 761 ms | 43.0k tok/s | ETA 0h02m
+step   357/585 | epoch 1.83 | loss 1.7004 | lr 4.47e-05 | norm 0.640 | 759 ms | 43.2k tok/s | ETA 0h02m
+step   358/585 | epoch 1.84 | loss 1.5960 | lr 4.44e-05 | norm 0.638 | 764 ms | 42.9k tok/s | ETA 0h02m
+step   359/585 | epoch 1.84 | loss 1.4697 | lr 4.41e-05 | norm 0.658 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   360/585 | epoch 1.85 | loss 1.5798 | lr 4.39e-05 | norm 0.667 | 758 ms | 43.2k tok/s | ETA 0h02m | GPU 70C 2565MHz 82W
+step   361/585 | epoch 1.85 | loss 1.6590 | lr 4.36e-05 | norm 0.653 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   362/585 | epoch 1.86 | loss 1.6042 | lr 4.34e-05 | norm 0.654 | 757 ms | 43.3k tok/s | ETA 0h02m
+step   363/585 | epoch 1.86 | loss 1.5585 | lr 4.31e-05 | norm 0.669 | 765 ms | 42.8k tok/s | ETA 0h02m
+step   364/585 | epoch 1.87 | loss 1.5384 | lr 4.29e-05 | norm 0.637 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   365/585 | epoch 1.87 | loss 1.6358 | lr 4.26e-05 | norm 0.679 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   366/585 | epoch 1.88 | loss 1.5696 | lr 4.24e-05 | norm 0.660 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   367/585 | epoch 1.88 | loss 1.6858 | lr 4.21e-05 | norm 0.669 | 763 ms | 43.0k tok/s | ETA 0h02m
+step   368/585 | epoch 1.89 | loss 1.6760 | lr 4.19e-05 | norm 0.677 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   369/585 | epoch 1.89 | loss 1.5779 | lr 4.16e-05 | norm 0.641 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   370/585 | epoch 1.90 | loss 1.5863 | lr 4.13e-05 | norm 0.638 | 764 ms | 42.9k tok/s | ETA 0h02m | GPU 74C 2565MHz 89W
+step   371/585 | epoch 1.90 | loss 1.6289 | lr 4.11e-05 | norm 0.690 | 759 ms | 43.2k tok/s | ETA 0h02m
+step   372/585 | epoch 1.91 | loss 1.6620 | lr 4.08e-05 | norm 0.653 | 759 ms | 43.2k tok/s | ETA 0h02m
+step   373/585 | epoch 1.91 | loss 1.6236 | lr 4.06e-05 | norm 0.635 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   374/585 | epoch 1.92 | loss 1.6921 | lr 4.03e-05 | norm 0.670 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   375/585 | epoch 1.92 | loss 1.5234 | lr 4.01e-05 | norm 0.652 | 758 ms | 43.2k tok/s | ETA 0h02m
+step   376/585 | epoch 1.93 | loss 1.5961 | lr 3.98e-05 | norm 0.650 | 763 ms | 43.0k tok/s | ETA 0h02m
+step   377/585 | epoch 1.93 | loss 1.5604 | lr 3.96e-05 | norm 0.658 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   378/585 | epoch 1.94 | loss 1.6151 | lr 3.93e-05 | norm 0.658 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   379/585 | epoch 1.94 | loss 1.6839 | lr 3.91e-05 | norm 0.652 | 758 ms | 43.2k tok/s | ETA 0h02m
+step   380/585 | epoch 1.95 | loss 1.5719 | lr 3.89e-05 | norm 0.681 | 763 ms | 43.0k tok/s | ETA 0h02m | GPU 75C 2565MHz 89W
+step   381/585 | epoch 1.95 | loss 1.7785 | lr 3.86e-05 | norm 0.646 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   382/585 | epoch 1.96 | loss 1.5764 | lr 3.84e-05 | norm 0.658 | 758 ms | 43.2k tok/s | ETA 0h02m
+step   383/585 | epoch 1.96 | loss 1.7139 | lr 3.81e-05 | norm 0.681 | 763 ms | 43.0k tok/s | ETA 0h02m
+step   384/585 | epoch 1.97 | loss 1.6557 | lr 3.79e-05 | norm 0.639 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   385/585 | epoch 1.97 | loss 1.5823 | lr 3.76e-05 | norm 0.645 | 759 ms | 43.2k tok/s | ETA 0h02m
+step   386/585 | epoch 1.98 | loss 1.6421 | lr 3.74e-05 | norm 0.687 | 757 ms | 43.3k tok/s | ETA 0h02m
+step   387/585 | epoch 1.98 | loss 1.6031 | lr 3.71e-05 | norm 0.669 | 763 ms | 43.0k tok/s | ETA 0h02m
+step   388/585 | epoch 1.99 | loss 1.7707 | lr 3.69e-05 | norm 0.683 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   389/585 | epoch 1.99 | loss 1.5954 | lr 3.67e-05 | norm 0.690 | 757 ms | 43.3k tok/s | ETA 0h02m
+step   390/585 | epoch 2.00 | loss 1.3767 | lr 3.64e-05 | norm 0.662 | 760 ms | 43.1k tok/s | ETA 0h02m | GPU 75C 2565MHz 89W
+step   391/585 | epoch 2.01 | loss 1.4431 | lr 3.62e-05 | norm 0.643 | 756 ms | 43.3k tok/s | ETA 0h02m
+step   392/585 | epoch 2.01 | loss 1.5327 | lr 3.59e-05 | norm 0.655 | 764 ms | 42.9k tok/s | ETA 0h02m
+step   393/585 | epoch 2.02 | loss 1.5147 | lr 3.57e-05 | norm 0.676 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   394/585 | epoch 2.02 | loss 1.4938 | lr 3.55e-05 | norm 0.656 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   395/585 | epoch 2.03 | loss 1.4205 | lr 3.52e-05 | norm 0.631 | 759 ms | 43.2k tok/s | ETA 0h02m
+step   396/585 | epoch 2.03 | loss 1.4467 | lr 3.50e-05 | norm 0.634 | 759 ms | 43.2k tok/s | ETA 0h02m
+step   397/585 | epoch 2.04 | loss 1.4099 | lr 3.47e-05 | norm 0.653 | 757 ms | 43.3k tok/s | ETA 0h02m
+step   398/585 | epoch 2.04 | loss 1.5053 | lr 3.45e-05 | norm 0.673 | 763 ms | 43.0k tok/s | ETA 0h02m
+step   399/585 | epoch 2.05 | loss 1.4724 | lr 3.43e-05 | norm 0.624 | 761 ms | 43.0k tok/s | ETA 0h02m
+  eval @ step 400: chat val loss 2.0161 (everyday 1.698  magpie 2.054  oasst 2.740  openhermes 2.076) | pretrain val 1.8485 | 2.4s
+  chat samples @ step 400:
+    > USER: Hi! How are you? | BOT: Hello! I'm happy to chat. What's on your mind?
+    > USER: What is your name? | BOT: My name is Ray. I'm a small AI assistant. It's nice to meet you!
+    > USER: Can you tell me a short story about a cat? | BOT: Sure! Here's a short story about a cat: /  / Once upon a time, there was a little cat named Kitty. She lived in a small house with her best friend, a girl named Sue. They played to [no end]
+    > USER: Why do we need to sleep? | BOT: We require our bodies to rest, release carbon dioxide, and produce oxygen as part of the enzyme-poor cleaning process. This helps keep us healthy and happy. When we sleep, the body [no end]
+    > USER: What should I eat for breakfast? | BOT: To eat for breakfast, make sure to limit your intake of sugary drinks and whole foods like toast, yogurt, or banana. Try to limit your intake of added sugars, sodium, and saturated
+    > USER: I feel a bit sad today. | BOT: That's completely normal. It's normal to feel down sometimes, even after a few weeks of resting or drinking. I like to do things my way and see how they make you feel. Can you tell [no end]
+    stopped with <|end|>: 3/6
+step   400/585 | epoch 2.05 | loss 1.5762 | lr 3.40e-05 | norm 0.651 | 853 ms | 38.4k tok/s | ETA 0h02m | GPU 72C 2565MHz 88W
+step   401/585 | epoch 2.06 | loss 1.3778 | lr 3.38e-05 | norm 0.622 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   402/585 | epoch 2.06 | loss 1.4939 | lr 3.36e-05 | norm 0.653 | 758 ms | 43.2k tok/s | ETA 0h02m
+step   403/585 | epoch 2.07 | loss 1.4783 | lr 3.33e-05 | norm 0.663 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   404/585 | epoch 2.07 | loss 1.4435 | lr 3.31e-05 | norm 0.612 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   405/585 | epoch 2.08 | loss 1.4266 | lr 3.29e-05 | norm 0.627 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   406/585 | epoch 2.08 | loss 1.5201 | lr 3.27e-05 | norm 0.635 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   407/585 | epoch 2.09 | loss 1.4725 | lr 3.24e-05 | norm 0.653 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   408/585 | epoch 2.09 | loss 1.5527 | lr 3.22e-05 | norm 0.671 | 757 ms | 43.3k tok/s | ETA 0h02m
+step   409/585 | epoch 2.10 | loss 1.4902 | lr 3.20e-05 | norm 0.615 | 766 ms | 42.8k tok/s | ETA 0h02m
+step   410/585 | epoch 2.10 | loss 1.3869 | lr 3.17e-05 | norm 0.660 | 761 ms | 43.0k tok/s | ETA 0h02m | GPU 74C 2565MHz 82W
+step   411/585 | epoch 2.11 | loss 1.4589 | lr 3.15e-05 | norm 0.624 | 764 ms | 42.9k tok/s | ETA 0h02m
+step   412/585 | epoch 2.11 | loss 1.4207 | lr 3.13e-05 | norm 0.622 | 761 ms | 43.0k tok/s | ETA 0h02m
+step   413/585 | epoch 2.12 | loss 1.4619 | lr 3.11e-05 | norm 0.661 | 765 ms | 42.8k tok/s | ETA 0h02m
+step   414/585 | epoch 2.12 | loss 1.5239 | lr 3.08e-05 | norm 0.650 | 763 ms | 42.9k tok/s | ETA 0h02m
+step   415/585 | epoch 2.13 | loss 1.4769 | lr 3.06e-05 | norm 0.638 | 763 ms | 42.9k tok/s | ETA 0h02m
+step   416/585 | epoch 2.13 | loss 1.5188 | lr 3.04e-05 | norm 0.637 | 765 ms | 42.9k tok/s | ETA 0h02m
+step   417/585 | epoch 2.14 | loss 1.4342 | lr 3.02e-05 | norm 0.663 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   418/585 | epoch 2.14 | loss 1.5515 | lr 3.00e-05 | norm 0.684 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   419/585 | epoch 2.15 | loss 1.3704 | lr 2.97e-05 | norm 0.649 | 762 ms | 43.0k tok/s | ETA 0h02m
+step   420/585 | epoch 2.15 | loss 1.4277 | lr 2.95e-05 | norm 0.617 | 763 ms | 42.9k tok/s | ETA 0h02m | GPU 74C 2565MHz 89W
+step   421/585 | epoch 2.16 | loss 1.4372 | lr 2.93e-05 | norm 0.664 | 764 ms | 42.9k tok/s | ETA 0h02m
+step   422/585 | epoch 2.16 | loss 1.5134 | lr 2.91e-05 | norm 0.718 | 760 ms | 43.1k tok/s | ETA 0h02m
+step   423/585 | epoch 2.17 | loss 1.4220 | lr 2.89e-05 | norm 0.657 | 761 ms | 43.1k tok/s | ETA 0h02m
+step   424/585 | epoch 2.17 | loss 1.3980 | lr 2.87e-05 | norm 0.661 | 765 ms | 42.8k tok/s | ETA 0h02m
+step   425/585 | epoch 2.18 | loss 1.4488 | lr 2.84e-05 | norm 0.638 | 758 ms | 43.2k tok/s | ETA 0h02m
+step   426/585 | epoch 2.18 | loss 1.4877 | lr 2.82e-05 | norm 0.643 | 767 ms | 42.7k tok/s | ETA 0h02m
+step   427/585 | epoch 2.19 | loss 1.4853 | lr 2.80e-05 | norm 0.684 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   428/585 | epoch 2.19 | loss 1.4764 | lr 2.78e-05 | norm 0.648 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   429/585 | epoch 2.20 | loss 1.4784 | lr 2.76e-05 | norm 0.649 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   430/585 | epoch 2.21 | loss 1.5218 | lr 2.74e-05 | norm 0.701 | 759 ms | 43.1k tok/s | ETA 0h01m | GPU 75C 2565MHz 90W
+step   431/585 | epoch 2.21 | loss 1.4642 | lr 2.72e-05 | norm 0.644 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   432/585 | epoch 2.22 | loss 1.5006 | lr 2.70e-05 | norm 0.634 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   433/585 | epoch 2.22 | loss 1.4071 | lr 2.68e-05 | norm 0.608 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   434/585 | epoch 2.23 | loss 1.4672 | lr 2.66e-05 | norm 0.654 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   435/585 | epoch 2.23 | loss 1.4617 | lr 2.64e-05 | norm 0.655 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   436/585 | epoch 2.24 | loss 1.4856 | lr 2.62e-05 | norm 0.684 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   437/585 | epoch 2.24 | loss 1.5393 | lr 2.60e-05 | norm 0.679 | 756 ms | 43.3k tok/s | ETA 0h01m
+step   438/585 | epoch 2.25 | loss 1.5154 | lr 2.57e-05 | norm 0.683 | 762 ms | 43.0k tok/s | ETA 0h01m
+step   439/585 | epoch 2.25 | loss 1.5137 | lr 2.55e-05 | norm 0.669 | 761 ms | 43.0k tok/s | ETA 0h01m
+step   440/585 | epoch 2.26 | loss 1.5540 | lr 2.54e-05 | norm 0.667 | 761 ms | 43.1k tok/s | ETA 0h01m | GPU 75C 2565MHz 89W
+step   441/585 | epoch 2.26 | loss 1.4007 | lr 2.52e-05 | norm 0.658 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   442/585 | epoch 2.27 | loss 1.4386 | lr 2.50e-05 | norm 0.666 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   443/585 | epoch 2.27 | loss 1.4641 | lr 2.48e-05 | norm 0.641 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   444/585 | epoch 2.28 | loss 1.4054 | lr 2.46e-05 | norm 0.668 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   445/585 | epoch 2.28 | loss 1.4561 | lr 2.44e-05 | norm 0.625 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   446/585 | epoch 2.29 | loss 1.5181 | lr 2.42e-05 | norm 0.687 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   447/585 | epoch 2.29 | loss 1.4686 | lr 2.40e-05 | norm 0.661 | 759 ms | 43.2k tok/s | ETA 0h01m
+step   448/585 | epoch 2.30 | loss 1.4287 | lr 2.38e-05 | norm 0.679 | 759 ms | 43.2k tok/s | ETA 0h01m
+step   449/585 | epoch 2.30 | loss 1.4934 | lr 2.36e-05 | norm 0.677 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   450/585 | epoch 2.31 | loss 1.4539 | lr 2.34e-05 | norm 0.623 | 757 ms | 43.3k tok/s | ETA 0h01m | GPU 74C 2565MHz 80W
+step   451/585 | epoch 2.31 | loss 1.3358 | lr 2.32e-05 | norm 0.609 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   452/585 | epoch 2.32 | loss 1.5337 | lr 2.30e-05 | norm 0.692 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   453/585 | epoch 2.32 | loss 1.5068 | lr 2.29e-05 | norm 0.667 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   454/585 | epoch 2.33 | loss 1.4995 | lr 2.27e-05 | norm 0.661 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   455/585 | epoch 2.33 | loss 1.4820 | lr 2.25e-05 | norm 0.657 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   456/585 | epoch 2.34 | loss 1.4869 | lr 2.23e-05 | norm 0.693 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   457/585 | epoch 2.34 | loss 1.5025 | lr 2.21e-05 | norm 0.672 | 758 ms | 43.3k tok/s | ETA 0h01m
+step   458/585 | epoch 2.35 | loss 1.4154 | lr 2.19e-05 | norm 0.706 | 763 ms | 43.0k tok/s | ETA 0h01m
+step   459/585 | epoch 2.35 | loss 1.6080 | lr 2.18e-05 | norm 0.670 | 762 ms | 43.0k tok/s | ETA 0h01m
+step   460/585 | epoch 2.36 | loss 1.3891 | lr 2.16e-05 | norm 0.660 | 761 ms | 43.0k tok/s | ETA 0h01m | GPU 75C 2565MHz 89W
+step   461/585 | epoch 2.36 | loss 1.3663 | lr 2.14e-05 | norm 0.636 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   462/585 | epoch 2.37 | loss 1.3967 | lr 2.12e-05 | norm 0.673 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   463/585 | epoch 2.37 | loss 1.5498 | lr 2.11e-05 | norm 0.685 | 763 ms | 42.9k tok/s | ETA 0h01m
+step   464/585 | epoch 2.38 | loss 1.4244 | lr 2.09e-05 | norm 0.680 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   465/585 | epoch 2.38 | loss 1.5789 | lr 2.07e-05 | norm 0.677 | 759 ms | 43.1k tok/s | ETA 0h01m
+step   466/585 | epoch 2.39 | loss 1.2868 | lr 2.05e-05 | norm 0.655 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   467/585 | epoch 2.39 | loss 1.5072 | lr 2.04e-05 | norm 0.654 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   468/585 | epoch 2.40 | loss 1.6049 | lr 2.02e-05 | norm 0.642 | 759 ms | 43.2k tok/s | ETA 0h01m
+step   469/585 | epoch 2.41 | loss 1.4833 | lr 2.00e-05 | norm 0.644 | 765 ms | 42.8k tok/s | ETA 0h01m
+step   470/585 | epoch 2.41 | loss 1.4683 | lr 1.99e-05 | norm 0.694 | 757 ms | 43.3k tok/s | ETA 0h01m | GPU 75C 2565MHz 89W
+step   471/585 | epoch 2.42 | loss 1.6036 | lr 1.97e-05 | norm 0.666 | 763 ms | 43.0k tok/s | ETA 0h01m
+step   472/585 | epoch 2.42 | loss 1.5389 | lr 1.95e-05 | norm 0.664 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   473/585 | epoch 2.43 | loss 1.5887 | lr 1.94e-05 | norm 0.682 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   474/585 | epoch 2.43 | loss 1.4941 | lr 1.92e-05 | norm 0.648 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   475/585 | epoch 2.44 | loss 1.5237 | lr 1.91e-05 | norm 0.665 | 762 ms | 43.0k tok/s | ETA 0h01m
+step   476/585 | epoch 2.44 | loss 1.4276 | lr 1.89e-05 | norm 0.661 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   477/585 | epoch 2.45 | loss 1.4986 | lr 1.88e-05 | norm 0.627 | 763 ms | 42.9k tok/s | ETA 0h01m
+step   478/585 | epoch 2.45 | loss 1.4528 | lr 1.86e-05 | norm 0.673 | 756 ms | 43.3k tok/s | ETA 0h01m
+step   479/585 | epoch 2.46 | loss 1.6273 | lr 1.84e-05 | norm 0.662 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   480/585 | epoch 2.46 | loss 1.4329 | lr 1.83e-05 | norm 0.665 | 762 ms | 43.0k tok/s | ETA 0h01m | GPU 74C 2565MHz 90W
+step   481/585 | epoch 2.47 | loss 1.4979 | lr 1.81e-05 | norm 0.689 | 756 ms | 43.3k tok/s | ETA 0h01m
+step   482/585 | epoch 2.47 | loss 1.5128 | lr 1.80e-05 | norm 0.615 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   483/585 | epoch 2.48 | loss 1.5349 | lr 1.78e-05 | norm 0.657 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   484/585 | epoch 2.48 | loss 1.4056 | lr 1.77e-05 | norm 0.674 | 764 ms | 42.9k tok/s | ETA 0h01m
+step   485/585 | epoch 2.49 | loss 1.4875 | lr 1.75e-05 | norm 0.648 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   486/585 | epoch 2.49 | loss 1.5691 | lr 1.74e-05 | norm 0.664 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   487/585 | epoch 2.50 | loss 1.4685 | lr 1.72e-05 | norm 0.653 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   488/585 | epoch 2.50 | loss 1.4532 | lr 1.71e-05 | norm 0.647 | 759 ms | 43.2k tok/s | ETA 0h01m
+step   489/585 | epoch 2.51 | loss 1.4893 | lr 1.70e-05 | norm 0.655 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   490/585 | epoch 2.51 | loss 1.4583 | lr 1.68e-05 | norm 0.648 | 764 ms | 42.9k tok/s | ETA 0h01m | GPU 75C 2565MHz 89W
+step   491/585 | epoch 2.52 | loss 1.5237 | lr 1.67e-05 | norm 0.661 | 759 ms | 43.2k tok/s | ETA 0h01m
+step   492/585 | epoch 2.52 | loss 1.4839 | lr 1.65e-05 | norm 0.666 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   493/585 | epoch 2.53 | loss 1.4101 | lr 1.64e-05 | norm 0.646 | 761 ms | 43.0k tok/s | ETA 0h01m
+step   494/585 | epoch 2.53 | loss 1.4780 | lr 1.63e-05 | norm 0.663 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   495/585 | epoch 2.54 | loss 1.4956 | lr 1.61e-05 | norm 0.684 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   496/585 | epoch 2.54 | loss 1.3947 | lr 1.60e-05 | norm 0.647 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   497/585 | epoch 2.55 | loss 1.4529 | lr 1.59e-05 | norm 0.640 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   498/585 | epoch 2.55 | loss 1.6160 | lr 1.57e-05 | norm 0.680 | 758 ms | 43.2k tok/s | ETA 0h01m
+step   499/585 | epoch 2.56 | loss 1.3826 | lr 1.56e-05 | norm 0.627 | 762 ms | 43.0k tok/s | ETA 0h01m
+  eval @ step 500: chat val loss 2.0147 (everyday 1.709  magpie 2.046  oasst 2.745  openhermes 2.079) | pretrain val 1.8613 | 2.4s
+  chat samples @ step 500:
+    > USER: Hi! How are you? | BOT: Hello! I'm happy to chat. What's on your mind?
+    > USER: What is your name? | BOT: My name is Ray. I'm a small AI assistant. It's nice to meet you!
+    > USER: Can you tell me a short story about a cat? | BOT: Here's a story for you: /  / Once upon a time, there was a little girl named Lily. She had a pet dog named Max. They loved to play together in the park. One day, they saw a big bal [no end]
+    > USER: Why do we need to sleep? | BOT: We require our rest to function properly, and if we're not actively aware of how much sleep it takes to wake us up, it can be caused by things like overtime and weight gain. /  / I [no end]
+    > USER: What should I eat for breakfast? | BOT: To find the perfect breakfast, start by making a toast with butter, syrup, and any other preferred sweeteners you like, such as honey or maple syrup, or something else. If you want [no end]
+    > USER: I feel a bit sad today. | BOT: Ah, good morning! It's lovely to see you again. I'm so glad you're here. Please, do stop and take a deep breath. Can I help you? You should talk to me about what's bothering you. / [no end]
+    stopped with <|end|>: 2/6
+step   500/585 | epoch 2.56 | loss 1.4833 | lr 1.55e-05 | norm 0.656 | 849 ms | 38.6k tok/s | ETA 0h01m | GPU 72C 2565MHz 86W
+step   501/585 | epoch 2.57 | loss 1.4251 | lr 1.54e-05 | norm 0.677 | 757 ms | 43.3k tok/s | ETA 0h01m
+step   502/585 | epoch 2.57 | loss 1.4091 | lr 1.52e-05 | norm 0.626 | 763 ms | 42.9k tok/s | ETA 0h01m
+step   503/585 | epoch 2.58 | loss 1.4184 | lr 1.51e-05 | norm 0.633 | 761 ms | 43.1k tok/s | ETA 0h01m
+step   504/585 | epoch 2.58 | loss 1.3942 | lr 1.50e-05 | norm 0.653 | 764 ms | 42.9k tok/s | ETA 0h01m
+step   505/585 | epoch 2.59 | loss 1.4309 | lr 1.49e-05 | norm 0.659 | 760 ms | 43.1k tok/s | ETA 0h01m
+step   506/585 | epoch 2.59 | loss 1.3658 | lr 1.48e-05 | norm 0.619 | 758 ms | 43.2k tok/s | ETA 0h00m
+step   507/585 | epoch 2.60 | loss 1.4627 | lr 1.46e-05 | norm 0.702 | 763 ms | 42.9k tok/s | ETA 0h00m
+step   508/585 | epoch 2.61 | loss 1.5796 | lr 1.45e-05 | norm 0.738 | 758 ms | 43.2k tok/s | ETA 0h00m
+step   509/585 | epoch 2.61 | loss 1.3765 | lr 1.44e-05 | norm 0.654 | 763 ms | 43.0k tok/s | ETA 0h00m
+step   510/585 | epoch 2.62 | loss 1.4577 | lr 1.43e-05 | norm 0.632 | 760 ms | 43.1k tok/s | ETA 0h00m | GPU 74C 2565MHz 88W
+step   511/585 | epoch 2.62 | loss 1.4533 | lr 1.42e-05 | norm 0.678 | 762 ms | 43.0k tok/s | ETA 0h00m
+step   512/585 | epoch 2.63 | loss 1.4603 | lr 1.41e-05 | norm 0.645 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   513/585 | epoch 2.63 | loss 1.4925 | lr 1.40e-05 | norm 0.655 | 764 ms | 42.9k tok/s | ETA 0h00m
+step   514/585 | epoch 2.64 | loss 1.5438 | lr 1.39e-05 | norm 0.679 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   515/585 | epoch 2.64 | loss 1.4079 | lr 1.37e-05 | norm 0.623 | 764 ms | 42.9k tok/s | ETA 0h00m
+step   516/585 | epoch 2.65 | loss 1.3518 | lr 1.36e-05 | norm 0.628 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   517/585 | epoch 2.65 | loss 1.4500 | lr 1.35e-05 | norm 0.662 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   518/585 | epoch 2.66 | loss 1.4795 | lr 1.34e-05 | norm 0.689 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   519/585 | epoch 2.66 | loss 1.4295 | lr 1.33e-05 | norm 0.641 | 758 ms | 43.2k tok/s | ETA 0h00m
+step   520/585 | epoch 2.67 | loss 1.4933 | lr 1.32e-05 | norm 0.663 | 758 ms | 43.2k tok/s | ETA 0h00m | GPU 74C 2565MHz 89W
+step   521/585 | epoch 2.67 | loss 1.5057 | lr 1.31e-05 | norm 0.703 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   522/585 | epoch 2.68 | loss 1.4407 | lr 1.30e-05 | norm 0.677 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   523/585 | epoch 2.68 | loss 1.4776 | lr 1.29e-05 | norm 0.648 | 763 ms | 42.9k tok/s | ETA 0h00m
+step   524/585 | epoch 2.69 | loss 1.5748 | lr 1.29e-05 | norm 0.667 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   525/585 | epoch 2.69 | loss 1.4911 | lr 1.28e-05 | norm 0.610 | 763 ms | 42.9k tok/s | ETA 0h00m
+step   526/585 | epoch 2.70 | loss 1.4609 | lr 1.27e-05 | norm 0.642 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   527/585 | epoch 2.70 | loss 1.4287 | lr 1.26e-05 | norm 0.655 | 764 ms | 42.9k tok/s | ETA 0h00m
+step   528/585 | epoch 2.71 | loss 1.4745 | lr 1.25e-05 | norm 0.643 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   529/585 | epoch 2.71 | loss 1.4248 | lr 1.24e-05 | norm 0.646 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   530/585 | epoch 2.72 | loss 1.4717 | lr 1.23e-05 | norm 0.654 | 757 ms | 43.3k tok/s | ETA 0h00m | GPU 74C 2565MHz 88W
+step   531/585 | epoch 2.72 | loss 1.5158 | lr 1.22e-05 | norm 0.645 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   532/585 | epoch 2.73 | loss 1.4987 | lr 1.22e-05 | norm 0.657 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   533/585 | epoch 2.73 | loss 1.4477 | lr 1.21e-05 | norm 0.683 | 762 ms | 43.0k tok/s | ETA 0h00m
+step   534/585 | epoch 2.74 | loss 1.4767 | lr 1.20e-05 | norm 0.617 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   535/585 | epoch 2.74 | loss 1.4754 | lr 1.19e-05 | norm 0.669 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   536/585 | epoch 2.75 | loss 1.5548 | lr 1.18e-05 | norm 0.636 | 764 ms | 42.9k tok/s | ETA 0h00m
+step   537/585 | epoch 2.75 | loss 1.4935 | lr 1.18e-05 | norm 0.650 | 755 ms | 43.4k tok/s | ETA 0h00m
+step   538/585 | epoch 2.76 | loss 1.5173 | lr 1.17e-05 | norm 0.655 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   539/585 | epoch 2.76 | loss 1.4487 | lr 1.16e-05 | norm 0.633 | 762 ms | 43.0k tok/s | ETA 0h00m
+step   540/585 | epoch 2.77 | loss 1.4142 | lr 1.16e-05 | norm 0.643 | 760 ms | 43.1k tok/s | ETA 0h00m | GPU 75C 2565MHz 92W
+step   541/585 | epoch 2.77 | loss 1.4448 | lr 1.15e-05 | norm 0.621 | 763 ms | 43.0k tok/s | ETA 0h00m
+step   542/585 | epoch 2.78 | loss 1.4230 | lr 1.14e-05 | norm 0.662 | 761 ms | 43.1k tok/s | ETA 0h00m
+step   543/585 | epoch 2.78 | loss 1.4437 | lr 1.14e-05 | norm 0.671 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   544/585 | epoch 2.79 | loss 1.4553 | lr 1.13e-05 | norm 0.655 | 763 ms | 42.9k tok/s | ETA 0h00m
+step   545/585 | epoch 2.79 | loss 1.3923 | lr 1.12e-05 | norm 0.669 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   546/585 | epoch 2.80 | loss 1.4175 | lr 1.12e-05 | norm 0.656 | 763 ms | 42.9k tok/s | ETA 0h00m
+step   547/585 | epoch 2.81 | loss 1.5536 | lr 1.11e-05 | norm 0.651 | 761 ms | 43.0k tok/s | ETA 0h00m
+step   548/585 | epoch 2.81 | loss 1.4670 | lr 1.11e-05 | norm 0.654 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   549/585 | epoch 2.82 | loss 1.4105 | lr 1.10e-05 | norm 0.661 | 761 ms | 43.0k tok/s | ETA 0h00m
+step   550/585 | epoch 2.82 | loss 1.4501 | lr 1.09e-05 | norm 0.645 | 759 ms | 43.2k tok/s | ETA 0h00m | GPU 75C 2565MHz 89W
+step   551/585 | epoch 2.83 | loss 1.4132 | lr 1.09e-05 | norm 0.658 | 762 ms | 43.0k tok/s | ETA 0h00m
+step   552/585 | epoch 2.83 | loss 1.4294 | lr 1.08e-05 | norm 0.649 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   553/585 | epoch 2.84 | loss 1.4896 | lr 1.08e-05 | norm 0.656 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   554/585 | epoch 2.84 | loss 1.4234 | lr 1.07e-05 | norm 0.656 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   555/585 | epoch 2.85 | loss 1.4830 | lr 1.07e-05 | norm 0.631 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   556/585 | epoch 2.85 | loss 1.4816 | lr 1.07e-05 | norm 0.662 | 761 ms | 43.1k tok/s | ETA 0h00m
+step   557/585 | epoch 2.86 | loss 1.4892 | lr 1.06e-05 | norm 0.681 | 762 ms | 43.0k tok/s | ETA 0h00m
+step   558/585 | epoch 2.86 | loss 1.4673 | lr 1.06e-05 | norm 0.666 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   559/585 | epoch 2.87 | loss 1.5160 | lr 1.05e-05 | norm 0.668 | 762 ms | 43.0k tok/s | ETA 0h00m
+step   560/585 | epoch 2.87 | loss 1.4741 | lr 1.05e-05 | norm 0.644 | 757 ms | 43.3k tok/s | ETA 0h00m | GPU 75C 2565MHz 87W
+step   561/585 | epoch 2.88 | loss 1.5120 | lr 1.04e-05 | norm 0.653 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   562/585 | epoch 2.88 | loss 1.4262 | lr 1.04e-05 | norm 0.651 | 764 ms | 42.9k tok/s | ETA 0h00m
+step   563/585 | epoch 2.89 | loss 1.4905 | lr 1.04e-05 | norm 0.639 | 761 ms | 43.1k tok/s | ETA 0h00m
+step   564/585 | epoch 2.89 | loss 1.4170 | lr 1.03e-05 | norm 0.625 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   565/585 | epoch 2.90 | loss 1.5327 | lr 1.03e-05 | norm 0.656 | 761 ms | 43.1k tok/s | ETA 0h00m
+step   566/585 | epoch 2.90 | loss 1.5045 | lr 1.03e-05 | norm 0.658 | 759 ms | 43.1k tok/s | ETA 0h00m
+step   567/585 | epoch 2.91 | loss 1.5331 | lr 1.03e-05 | norm 0.666 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   568/585 | epoch 2.91 | loss 1.4800 | lr 1.02e-05 | norm 0.656 | 759 ms | 43.2k tok/s | ETA 0h00m
+step   569/585 | epoch 2.92 | loss 1.4892 | lr 1.02e-05 | norm 0.672 | 763 ms | 43.0k tok/s | ETA 0h00m
+step   570/585 | epoch 2.92 | loss 1.5595 | lr 1.02e-05 | norm 0.680 | 757 ms | 43.3k tok/s | ETA 0h00m | GPU 76C 2565MHz 89W
+step   571/585 | epoch 2.93 | loss 1.4643 | lr 1.02e-05 | norm 0.660 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   572/585 | epoch 2.93 | loss 1.4775 | lr 1.01e-05 | norm 0.650 | 755 ms | 43.4k tok/s | ETA 0h00m
+step   573/585 | epoch 2.94 | loss 1.3862 | lr 1.01e-05 | norm 0.660 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   574/585 | epoch 2.94 | loss 1.4271 | lr 1.01e-05 | norm 0.649 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   575/585 | epoch 2.95 | loss 1.3930 | lr 1.01e-05 | norm 0.664 | 761 ms | 43.1k tok/s | ETA 0h00m
+step   576/585 | epoch 2.95 | loss 1.4051 | lr 1.01e-05 | norm 0.634 | 759 ms | 43.1k tok/s | ETA 0h00m
+step   577/585 | epoch 2.96 | loss 1.4033 | lr 1.00e-05 | norm 0.647 | 760 ms | 43.1k tok/s | ETA 0h00m
+step   578/585 | epoch 2.96 | loss 1.5567 | lr 1.00e-05 | norm 0.658 | 763 ms | 42.9k tok/s | ETA 0h00m
+step   579/585 | epoch 2.97 | loss 1.4542 | lr 1.00e-05 | norm 0.671 | 761 ms | 43.1k tok/s | ETA 0h00m
+step   580/585 | epoch 2.97 | loss 1.3893 | lr 1.00e-05 | norm 0.665 | 757 ms | 43.3k tok/s | ETA 0h00m | GPU 76C 2565MHz 89W
+step   581/585 | epoch 2.98 | loss 1.5025 | lr 1.00e-05 | norm 0.660 | 755 ms | 43.4k tok/s | ETA 0h00m
+step   582/585 | epoch 2.98 | loss 1.4036 | lr 1.00e-05 | norm 0.655 | 757 ms | 43.3k tok/s | ETA 0h00m
+step   583/585 | epoch 2.99 | loss 1.5052 | lr 1.00e-05 | norm 0.687 | 764 ms | 42.9k tok/s | ETA 0h00m
+  eval @ step 584: chat val loss 2.0120 (everyday 1.712  magpie 2.041  oasst 2.746  openhermes 2.078) | pretrain val 1.8627 | 2.4s
+  chat samples @ step 584:
+    > USER: Hi! How are you? | BOT: Hello! I'm happy to chat. What's on your mind?
+    > USER: What is your name? | BOT: I'm Ray, a small AI assistant. How can I help you today?
+    > USER: Can you tell me a short story about a cat? | BOT: Once upon a time, there was a little cat named Kitty. Kitty had a favorite toy, a long cord. She loved to play with the cord all day. / One day, Kitty was playing with her cord whe [no end]
+    > USER: Why do we need to sleep? | BOT: We sleep because of the fact that our bodies have their own internal clock, which is what keeps us on the ground and on the surface. This process is called "important nighttime sle
+    > USER: What should I eat for breakfast? | BOT: A good starting point would be to cut the toast into 1/4 of toast, which is the main seafood ingredient in the cooking process. You can also use a slotted spoon or a food filter on [no end]
+    > USER: I feel a bit sad today. | BOT: It's great to finally be here. Don't worry, it's just part of the process. I've been talking to my colleagues for years now, and I'm sure they understand that you're not alone in f [no end]
+    stopped with <|end|>: 3/6
+step   584/585 | epoch 2.99 | loss 1.4929 | lr 1.00e-05 | norm 0.665 | 854 ms | 38.4k tok/s | ETA 0h00m
+finished 585 steps; final chat val loss 2.0122; saved runs\sft_v4/final.pt

@@ -1,0 +1,13 @@
+# Install PyTorch first, with CUDA for training, from https://pytorch.org/get-started/locally/
+#   e.g. pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.8
+numpy>=2.0
+tokenizers>=0.21
+
+# data download and preparation (training only)
+huggingface_hub>=0.25
+pyarrow>=15
+
+# optional
+wcwidth          # ray_chat.py: exact screen widths for emoji and wide characters
+# transformers   # export_hf.py and test 4 in tests/test_model.py
