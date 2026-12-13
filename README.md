@@ -203,10 +203,10 @@ Real replies from the v4 test (temperature 0.7):
 > **You:** What is your name?<br>
 > **Ray:** My name's Ray. I'm a small AI assistant. It's nice to meet you!
 
-> **You:** My name is Sam.<br>
-> **Ray:** Nice to meet you, Sam! How can I help you today?<br>
+> **You:** My name is Sabari.<br>
+> **Ray:** Nice to meet you, Sabari! How can I help you today?<br>
 > **You:** What is my name?<br>
-> **Ray:** Your name is Sam.
+> **Ray:** Your name is Sabari.
 
 > **You:** What do plants need to grow?<br>
 > **Ray:** A plant needs water, sunlight, and nutrients from the soil to stay healthy. ...
